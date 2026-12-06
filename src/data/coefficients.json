@@ -12,7 +12,8 @@
     "Mathématiques": 2,
     "Maths": 2,
     "Sciences de la Vie et de la Terre (SVT)": 1,
-    "SVT": 1
+    "SVT": 1,
+    "EPS": 1
   },
   "A2": {
     "Français": 5,
@@ -27,7 +28,8 @@
     "Mathématiques": 2,
     "Maths": 2,
     "SVT": 1,
-    "Sciences de la Vie et de la Terre (SVT)": 1
+    "Sciences de la Vie et de la Terre (SVT)": 1,
+    "EPS": 1
   },
   "B": {
     "Sciences Économiques et Sociales (SES)": 4,
@@ -41,7 +43,8 @@
     "Maths": 3,
     "Anglais": 2,
     "SVT": 2,
-    "Sciences de la Vie et de la Terre (SVT)": 2
+    "Sciences de la Vie et de la Terre (SVT)": 2,
+    "EPS": 1
   },
   "C": {
     "Mathématiques": 5,
@@ -54,7 +57,8 @@
     "SVT": 2,
     "Histoire-Géographie": 2,
     "Hist-Géo": 2,
-    "Anglais": 2
+    "Anglais": 2,
+    "EPS": 1
   },
   "D": {
     "SVT": 4,
@@ -68,7 +72,8 @@
     "Histoire-Géographie": 2,
     "Hist-Géo": 2,
     "Philosophie": 2,
-    "Philo": 2
+    "Philo": 2,
+    "EPS": 1
   },
   "E": {
     "Maths": 5,

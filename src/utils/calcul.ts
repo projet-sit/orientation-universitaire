@@ -183,7 +183,7 @@ export function resoudreCoefficient(matiere: string, serie: string): number {
  * Suivant les étapes spécifiées :
  * 1. Note * Coefficient pour chaque matière de la série
  * 2. Somme des résultats = Total des points
- * 3. Somme des coefficients (hors EPS) = Total des coefficients
+ * 3. Somme des coefficients (EPS incluse, coefficient 1) = Total des coefficients
  * 4. Moyenne générale = Total des points / Total des coefficients
  */
 export function calculerMoyenneGeneraleBac(
@@ -195,8 +195,6 @@ export function calculerMoyenneGeneraleBac(
   let totalCoeffs = 0;
 
   for (const matiere of matieres) {
-    // L'EPS est saisie mais n'entre pas dans la moyenne de classement officielle
-    if (matiere === 'EPS') continue;
     const note = notes[matiere] !== undefined ? notes[matiere] : 0;
     const coeff = resoudreCoefficient(matiere, serie);
     totalPoints += note * coeff;
