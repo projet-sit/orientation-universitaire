@@ -249,12 +249,11 @@ function App() {
 
       <section className="relative z-10 max-w-5xl mx-auto px-5 py-10 space-y-10 flex-1 w-full">
           {/* Chiffres clés */}
-          <div className="animate-fadeInUp grid grid-cols-2 md:grid-cols-4 gap-3">
+          <div className="animate-fadeInUp grid grid-cols-1 sm:grid-cols-3 gap-3">
             {[
               { valeur: String(NB_FILIERES), label: 'Filières référencées' },
               { valeur: '4', label: 'Universités publiques' },
-              { valeur: '5', label: 'Séries du Bac couvertes' },
-              { valeur: '0 FCFA', label: 'Accès libre et gratuit' }
+              { valeur: '5', label: 'Séries du Bac couvertes' }
             ].map((stat) => (
               <div key={stat.label} className="glass-card rounded-2xl px-4 py-4 text-center">
                 <p className="text-2xl md:text-3xl font-extrabold text-cyan-400 tabular-nums leading-none">
