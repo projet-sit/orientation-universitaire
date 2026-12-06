@@ -1,0 +1,162 @@
+{
+  "A1": {
+    "Français": 5,
+    "Philosophie": 4,
+    "Philo": 4,
+    "Histoire-Géographie": 4,
+    "Hist-Géo": 4,
+    "Anglais": 3,
+    "Espagnol/Allemand": 2,
+    "Espagnol": 2,
+    "Allemand": 2,
+    "Mathématiques": 2,
+    "Maths": 2,
+    "Sciences de la Vie et de la Terre (SVT)": 1,
+    "SVT": 1
+  },
+  "A2": {
+    "Français": 5,
+    "Philosophie": 4,
+    "Philo": 4,
+    "Histoire-Géographie": 4,
+    "Hist-Géo": 4,
+    "Anglais": 3,
+    "Langue vivante II": 2,
+    "Espagnol": 2,
+    "Allemand": 2,
+    "Mathématiques": 2,
+    "Maths": 2,
+    "SVT": 1,
+    "Sciences de la Vie et de la Terre (SVT)": 1
+  },
+  "B": {
+    "Sciences Économiques et Sociales (SES)": 4,
+    "Economie": 4,
+    "Français": 4,
+    "Histoire-Géographie": 4,
+    "Hist-Géo": 4,
+    "Philosophie": 3,
+    "Philo": 3,
+    "Mathématiques appliquées": 3,
+    "Maths": 3,
+    "Anglais": 2,
+    "SVT": 2,
+    "Sciences de la Vie et de la Terre (SVT)": 2
+  },
+  "C": {
+    "Mathématiques": 5,
+    "Maths": 5,
+    "Sciences Physiques": 5,
+    "PCT": 5,
+    "Français": 3,
+    "Philosophie": 3,
+    "Philo": 3,
+    "SVT": 2,
+    "Histoire-Géographie": 2,
+    "Hist-Géo": 2,
+    "Anglais": 2
+  },
+  "D": {
+    "SVT": 4,
+    "Sciences de la Vie et de la Terre (SVT)": 4,
+    "Sciences Physiques": 4,
+    "PCT": 4,
+    "Mathématiques": 4,
+    "Maths": 4,
+    "Français": 3,
+    "Anglais": 2,
+    "Histoire-Géographie": 2,
+    "Hist-Géo": 2,
+    "Philosophie": 2,
+    "Philo": 2
+  },
+  "E": {
+    "Maths": 5,
+    "PCT": 4,
+    "Construction_Mecanique": 4,
+    "Français": 2,
+    "Philo": 2,
+    "Hist-Géo": 2,
+    "Anglais": 2,
+    "EPS": 1
+  },
+  "F1": {
+    "Construction_Mecanique": 4,
+    "TP_Atelier": 3,
+    "Maths": 3,
+    "PCT": 2,
+    "Français": 2,
+    "Anglais": 2,
+    "Philo": 1
+  },
+  "F2": {
+    "Electronique": 4,
+    "Realisation_Maquette": 4,
+    "Mesures_Essais": 3,
+    "Maths": 3,
+    "Informatique": 2
+  },
+  "F3": {
+    "Electrotechnique": 4,
+    "Essais_Labo": 4,
+    "Maths": 3,
+    "PCT": 2,
+    "Français": 2,
+    "Anglais": 2
+  },
+  "F4": {
+    "RDM": 3,
+    "Maths": 3,
+    "Projet_Exploitation": 3,
+    "Dessin_Technique": 3,
+    "Beton_Arme": 2,
+    "Metre_Etude_Prix": 2,
+    "PCT": 2,
+    "Français": 2,
+    "Anglais": 2
+  },
+  "G1": {
+    "Secretariat_Bureautique": 5,
+    "Economie_Droit": 4,
+    "Français": 3,
+    "Anglais": 3,
+    "Maths": 2
+  },
+  "G2": {
+    "Comptabilite_Etude_Cas": 6,
+    "Maths_Appliquees_Stats": 3,
+    "Economie_Generale": 3,
+    "Français": 3,
+    "Droit": 2,
+    "Anglais": 2,
+    "EPS": 1
+  },
+  "G3": {
+    "Epreuve_Commerciale_Vente": 5,
+    "Economie_Droit": 4,
+    "Français": 3,
+    "Anglais": 3,
+    "Maths": 2
+  },
+  "DT_BTP": {
+    "Pratique_Chantier": 5,
+    "Technologie_Batiment": 4,
+    "Dessin_Technique": 3,
+    "Maths_Appliquees_RDM": 3,
+    "Français_Anglais": 2
+  },
+  "DT_FM_CEMS": {
+    "Atelier_Usinage": 5,
+    "Technologie_Dessin_Industriel": 4,
+    "Maths_PCT_Appliquees": 3,
+    "Français_Legislation": 2
+  },
+  "DEAT_Agroequipement": {
+    "Genie_Rural_Motorisation": 5,
+    "Maintenance_Engins": 4,
+    "Sciences_Sol_Topographie": 3,
+    "Maths_PCT_Appliquees": 3,
+    "Stage_Pratique": 4,
+    "Français_Economie_Rurale": 2
+  }
+}

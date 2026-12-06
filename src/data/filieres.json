@@ -1,0 +1,1752 @@
+[
+  {
+    "id": "uac_irsp_sante_publique",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "Institut Régional de Santé Publique (IRSP)",
+    "nom": "Santé publique polyvalente",
+    "series": ["C", "D"],
+    "matieres": ["SVT", "PCT", "Maths"]
+  },
+  {
+    "id": "uac_imsp_classes_prepa",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "Institut de Mathématiques et de Sciences Physiques (IMSP)",
+    "nom": "Classes préparatoires MPSI/PCSI",
+    "series": ["C", "D", "E", "F"],
+    "matieres": ["Maths", "PCT", "Français"]
+  },
+  {
+    "id": "uac_inmaac_admin_culturelle",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "Institut National des Métiers d'Arts, d'Archéologie et de la Culture (INMAAC)",
+    "nom": "Administration Culturelle",
+    "series": ["A1", "A2", "B", "C", "D"],
+    "matieres": ["Français", "Hist-Géo", "Philo"]
+  },
+  {
+    "id": "uac_inmaac_arts_dramatiques",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "Institut National des Métiers d'Arts, d'Archéologie et de la Culture (INMAAC)",
+    "nom": "Arts dramatiques",
+    "series": ["A1", "A2", "B", "C", "D"],
+    "matieres": ["Français", "Hist-Géo", "Philo"]
+  },
+  {
+    "id": "uac_inmaac_arts_plastiques",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "Institut National des Métiers d'Arts, d'Archéologie et de la Culture (INMAAC)",
+    "nom": "Arts Plastiques",
+    "series": ["A1", "A2", "B", "C", "D"],
+    "matieres": ["Français", "Maths", "Philo"]
+  },
+  {
+    "id": "uac_inmaac_musique",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "Institut National des Métiers d'Arts, d'Archéologie et de la Culture (INMAAC)",
+    "nom": "Musique et Musicologie",
+    "series": ["A1", "A2", "B", "C", "D"],
+    "matieres": ["Français", "Anglais", "Maths"]
+  },
+  {
+    "id": "uac_inmaac_cinema",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "Institut National des Métiers d'Arts, d'Archéologie et de la Culture (INMAAC)",
+    "nom": "Cinéma et Audiovisuel",
+    "series": ["A1", "A2", "B", "C", "D"],
+    "matieres": ["Français", "PCT", "Philo"]
+  },
+  {
+    "id": "uac_cifred_environnement",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "Centre Inter Facultaire de Formation et de Recherche en Environnement (CIFRED)",
+    "nom": "Environnement, Hygiène et Santé publique",
+    "series": ["A1", "A2", "B", "C", "D", "EA"],
+    "matieres": ["SVT", "PCT", "Hist-Géo"]
+  },
+  {
+    "id": "uac_igate_cadre_vie",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "Institut de Cadre de Vie (IGATE)",
+    "nom": "Gestion du cadre de vie",
+    "series": ["A1", "A2", "B", "C", "D"],
+    "matieres": ["Maths", "Français", "Hist-Géo"]
+  },
+  {
+    "id": "uac_igate_climatiques",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "Institut de Cadre de Vie (IGATE)",
+    "nom": "Gestion des changements climatiques et des écosystèmes",
+    "series": ["C", "D", "EA"],
+    "matieres": ["Maths", "Français", "Hist-Géo"]
+  },
+  {
+    "id": "uac_igate_geomatique",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "Institut de Cadre de Vie (IGATE)",
+    "nom": "Géomatique et Environnement",
+    "series": ["C", "D"],
+    "matieres": ["Maths", "Français", "Hist-Géo"]
+  },
+  {
+    "id": "uac_igate_planification",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "Institut de Cadre de Vie (IGATE)",
+    "nom": "Planification et Gestion des espaces urbains et ruraux",
+    "series": ["A1", "A2", "B", "C", "D"],
+    "matieres": ["Maths", "Français", "Hist-Géo"]
+  },
+  {
+    "id": "uac_inmes_infirmieres",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "Institut National Médico-Sanitaire (INMeS)",
+    "nom": "Sciences Infirmières",
+    "series": ["C", "D"],
+    "matieres": ["Maths", "PCT", "SVT"]
+  },
+  {
+    "id": "uac_inmes_obstetricales",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "Institut National Médico-Sanitaire (INMeS)",
+    "nom": "Sciences Obstétricales",
+    "series": ["C", "D"],
+    "matieres": ["Maths", "PCT", "SVT"]
+  },
+  {
+    "id": "uac_ine_hydrologie",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "Institut National de l'Eau (INE)",
+    "nom": "Hydrologie quantitative et Gestion intégrée des Ressources",
+    "series": ["C", "D"],
+    "matieres": ["Maths", "PCT", "SVT"]
+  },
+  {
+    "id": "uac_ine_hydrogeologie",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "Institut National de l'Eau (INE)",
+    "nom": "Hydrogéologie et Gestion intégrée des Ressources",
+    "series": ["C", "D"],
+    "matieres": ["Maths", "PCT", "SVT"]
+  },
+  {
+    "id": "uac_ine_ecohydrologie",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "Institut National de l'Eau (INE)",
+    "nom": "Ecohydrologie et Gestion intégrée des Ressources",
+    "series": ["C", "D"],
+    "matieres": ["Maths", "PCT", "SVT"]
+  },
+  {
+    "id": "uac_ine_crises",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "Institut National de l'Eau (INE)",
+    "nom": "Gestion des crises et risques liés à l'eau et au climat",
+    "series": ["C", "D", "EA"],
+    "matieres": ["Maths", "PCT", "SVT"]
+  },
+  {
+    "id": "uac_ine_genie_rural",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "Institut National de l'Eau (INE)",
+    "nom": "Génie rural et Maîtrise de l'Eau",
+    "series": ["C", "D", "EA"],
+    "matieres": ["Maths", "PCT", "SVT"]
+  },
+  {
+    "id": "uac_ine_hydraulique",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "Institut National de l'Eau (INE)",
+    "nom": "Hydraulique et Assainissement",
+    "series": ["C", "D", "EA"],
+    "matieres": ["Maths", "PCT", "SVT"]
+  },
+  {
+    "id": "uac_ine_eau_hygiene",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "Institut National de l'Eau (INE)",
+    "nom": "Eau Hygiène et Assainissement",
+    "series": ["C", "D", "EA"],
+    "matieres": ["Maths", "PCT", "SVT"]
+  },
+  {
+    "id": "uac_eneam_reseaux",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "École Nationale d'Economie Appliquée et de Management (ENEAM)",
+    "nom": "Administration des Réseaux informatiques",
+    "series": ["C", "D"],
+    "matieres": ["Maths", "Français", "Anglais"]
+  },
+  {
+    "id": "uac_eneam_analyse",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "École Nationale d'Economie Appliquée et de Management (ENEAM)",
+    "nom": "Analyse Informatique et Programmation",
+    "series": ["C", "D"],
+    "matieres": ["Maths", "Français", "Anglais"]
+  },
+  {
+    "id": "uac_eneam_assurance",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "École Nationale d'Economie Appliquée et de Management (ENEAM)",
+    "nom": "Assurance",
+    "series": ["C", "D"],
+    "matieres": ["Maths", "Français", "Anglais"]
+  },
+  {
+    "id": "uac_eneam_banque",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "École Nationale d'Economie Appliquée et de Management (ENEAM)",
+    "nom": "Banque et Finance de Marché",
+    "series": ["C", "D"],
+    "matieres": ["Maths", "Français", "Anglais"]
+  },
+  {
+    "id": "uac_eneam_marketing",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "École Nationale d'Economie Appliquée et de Management (ENEAM)",
+    "nom": "Marketing et Management Commercial",
+    "series": ["B", "C", "D"],
+    "matieres": ["Maths", "Français", "Anglais"]
+  },
+  {
+    "id": "uac_eneam_microfinance",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "École Nationale d'Economie Appliquée et de Management (ENEAM)",
+    "nom": "Banque et Institutions des Micro finances",
+    "series": ["C", "D"],
+    "matieres": ["Maths", "Français", "Anglais"]
+  },
+  {
+    "id": "uac_eneam_grh",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "École Nationale d'Economie Appliquée et de Management (ENEAM)",
+    "nom": "Gestion des Ressources Humaines",
+    "series": ["B", "C", "D"],
+    "matieres": ["Maths", "Français", "Anglais"]
+  },
+  {
+    "id": "uac_eneam_transports",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "École Nationale d'Economie Appliquée et de Management (ENEAM)",
+    "nom": "Gestion des Transports et Logistique",
+    "series": ["C", "D"],
+    "matieres": ["Maths", "Français", "Anglais"]
+  },
+  {
+    "id": "uac_eneam_logistique",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "École Nationale d'Economie Appliquée et de Management (ENEAM)",
+    "nom": "Gestion de Logistique",
+    "series": ["C", "D"],
+    "matieres": ["Maths", "Français", "Anglais"]
+  },
+  {
+    "id": "uac_eneam_projets",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "École Nationale d'Economie Appliquée et de Management (ENEAM)",
+    "nom": "Planification et Gestion des Projets",
+    "series": ["C", "D"],
+    "matieres": ["Maths", "Français", "Anglais"]
+  },
+  {
+    "id": "uac_eneam_developpement",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "École Nationale d'Economie Appliquée et de Management (ENEAM)",
+    "nom": "Planification et Economie du Développement Durable",
+    "series": ["C", "D"],
+    "matieres": ["Maths", "Français", "Anglais"]
+  },
+  {
+    "id": "uac_eneam_comptable",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "École Nationale d'Economie Appliquée et de Management (ENEAM)",
+    "nom": "Gestion Financière et Comptable",
+    "series": ["C", "D"],
+    "matieres": ["Maths", "Français", "Anglais"]
+  },
+  {
+    "id": "uac_epa_patrimoine",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "École du Patrimoine Africain (EPA)",
+    "nom": "Gestion du patrimoine culturel",
+    "series": ["A1", "A2", "B", "C", "D"],
+    "matieres": ["Hist-Géo", "Français", "Anglais"]
+  },
+  {
+    "id": "uac_enstic_journalisme",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "Ecole Nationale des Sciences et Techniques de l'Information et de la Communication (ENSTIC)",
+    "nom": "Journalisme",
+    "series": ["A1", "A2", "B", "C", "D"],
+    "matieres": ["Culture générale", "Hist-Géo", "Français"]
+  },
+  {
+    "id": "uac_enstic_audiovisuel",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "Ecole Nationale des Sciences et Techniques de l'Information et de la Communication (ENSTIC)",
+    "nom": "Métiers de l'Audiovisuel et du Multimédia",
+    "series": ["A1", "A2", "B", "C", "D"],
+    "matieres": ["Culture générale", "Hist-Géo", "Français"]
+  },
+  {
+    "id": "uac_enam_admin_gen",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "École Nationale d'Administration (ENAM)",
+    "nom": "Administration Générale",
+    "series": ["A1", "A2", "B", "C", "D"],
+    "matieres": ["Français", "Hist-Géo", "Philo"]
+  },
+  {
+    "id": "uac_enam_finances",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "École Nationale d'Administration (ENAM)",
+    "nom": "Administration des Finances",
+    "series": ["C", "D"],
+    "matieres": ["Maths", "Français", "Hist-Géo"]
+  },
+  {
+    "id": "uac_enam_secretariat",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "École Nationale d'Administration (ENAM)",
+    "nom": "Secrétariat de Gestion",
+    "series": ["A1", "A2", "B", "C", "D"],
+    "matieres": ["Anglais", "Français", "Hist-Géo"]
+  },
+  {
+    "id": "uac_enam_infodoc",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "École Nationale d'Administration (ENAM)",
+    "nom": "Sciences et Techniques de l'Information documentaire",
+    "series": ["A1", "A2", "B", "C", "D"],
+    "matieres": ["Anglais", "Français", "Hist-Géo"]
+  },
+  {
+    "id": "uac_ifri_logiciel",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "Institut de Formation et de Recherche en Informatique (IFRI)",
+    "nom": "Génie Logiciel",
+    "series": ["C", "D", "E"],
+    "matieres": ["Maths", "Anglais", "Français"]
+  },
+  {
+    "id": "uac_ifri_multimedia",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "Institut de Formation et de Recherche en Informatique (IFRI)",
+    "nom": "Internet et Multimédia",
+    "series": ["C", "D", "E"],
+    "matieres": ["Maths", "Anglais", "Français"]
+  },
+  {
+    "id": "uac_ifri_ia",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "Institut de Formation et de Recherche en Informatique (IFRI)",
+    "nom": "Intelligence artificielle",
+    "series": ["C", "D", "E"],
+    "matieres": ["Maths", "Anglais", "Français"]
+  },
+  {
+    "id": "uac_ifri_iot",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "Institut de Formation et de Recherche en Informatique (IFRI)",
+    "nom": "Systèmes embarqués et Internet des Objets",
+    "series": ["C", "D", "E"],
+    "matieres": ["Maths", "Anglais", "Français"]
+  },
+  {
+    "id": "uac_ifri_securite",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "Institut de Formation et de Recherche en Informatique (IFRI)",
+    "nom": "Sécurité Informatique",
+    "series": ["C", "D", "E"],
+    "matieres": ["Maths", "Anglais", "Français"]
+  },
+  {
+    "id": "uac_epac_agroalimentaire",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "Ecole Polytechnique d'Abomey-Calavi (EPAC)",
+    "nom": "Génie de Technologie Alimentaire",
+    "series": ["C", "D"],
+    "matieres": ["Maths", "PCT", "SVT"]
+  },
+  {
+    "id": "uac_epac_animale",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "Ecole Polytechnique d'Abomey-Calavi (EPAC)",
+    "nom": "Production et Santé animales",
+    "series": ["C", "D"],
+    "matieres": ["Maths", "PCT", "SVT"]
+  },
+  {
+    "id": "uac_epac_environnement",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "Ecole Polytechnique d'Abomey-Calavi (EPAC)",
+    "nom": "Génie de l'Environnement",
+    "series": ["C", "D"],
+    "matieres": ["Maths", "PCT", "SVT"]
+  },
+  {
+    "id": "uac_epac_imagerie",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "Ecole Polytechnique d'Abomey-Calavi (EPAC)",
+    "nom": "Génie d'Imagerie médicale et de Radiobiologie",
+    "series": ["C", "D"],
+    "matieres": ["Maths", "PCT", "SVT"]
+  },
+  {
+    "id": "uac_epac_civil",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "Ecole Polytechnique d'Abomey-Calavi (EPAC)",
+    "nom": "Génie Civil",
+    "series": ["C", "D", "E", "F4"],
+    "matieres": ["Maths", "PCT", "Anglais"]
+  },
+  {
+    "id": "uac_epac_machinisme",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "Ecole Polytechnique d'Abomey-Calavi (EPAC)",
+    "nom": "Machinisme Agricole",
+    "series": ["C", "D", "E", "F3"],
+    "matieres": ["Maths", "PCT", "Anglais"]
+  },
+  {
+    "id": "uac_epac_biomedical",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "Ecole Polytechnique d'Abomey-Calavi (EPAC)",
+    "nom": "Génie Biomédical",
+    "series": ["C", "D", "E", "F2", "F3"],
+    "matieres": ["Maths", "PCT", "Anglais"]
+  },
+  {
+    "id": "uac_ceforp_population",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "Centre de Formation et de Recherche en matière de Population (CEFORP)",
+    "nom": "Dynamique de Population et Planification Régionale",
+    "series": ["C", "D"],
+    "matieres": ["Maths", "Hist-Géo", "Anglais"]
+  },
+  {
+    "id": "uac_herci_negoce",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "Haute Ecole Régionale de Commerce International (HERCI)",
+    "nom": "Négoce International",
+    "series": ["B", "C", "D"],
+    "matieres": ["Maths", "Anglais", "Hist-Géo"]
+  },
+  {
+    "id": "uac_herci_relations",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "Haute Ecole Régionale de Commerce International (HERCI)",
+    "nom": "Gestion des Relations Maritimes Internationales",
+    "series": ["B", "C", "D"],
+    "matieres": ["Maths", "Anglais", "Hist-Géo"]
+  },
+  {
+    "id": "uac_herci_commerce",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "Haute Ecole Régionale de Commerce International (HERCI)",
+    "nom": "Commerce International",
+    "series": ["B", "C", "D"],
+    "matieres": ["Maths", "Anglais", "Hist-Géo"]
+  },
+  {
+    "id": "uac_injeps_eps",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "Institut National de la Jeunesse de l'Education Physique et Sportive (INJEPS)",
+    "nom": "Education Physique et Sportive",
+    "series": ["A1", "A2", "B", "C", "D"],
+    "matieres": ["Culture générale", "SVT", "Anglais"]
+  },
+  {
+    "id": "uac_injeps_entrainement",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "Institut National de la Jeunesse de l'Education Physique et Sportive (INJEPS)",
+    "nom": "Entrainement Sportif",
+    "series": ["A1", "A2", "B", "C", "D"],
+    "matieres": ["Culture générale", "SVT", "Anglais"]
+  },
+  {
+    "id": "uac_injeps_dev",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "Institut National de la Jeunesse de l'Education Physique et Sportive (INJEPS)",
+    "nom": "Développement communautaire",
+    "series": ["A1", "A2", "B", "C", "D"],
+    "matieres": ["Français", "Anglais", "Philo"]
+  },
+  {
+    "id": "uac_injeps_andragogie",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "Institut National de la Jeunesse de l'Education Physique et Sportive (INJEPS)",
+    "nom": "Andragogie",
+    "series": ["A1", "A2", "B", "C", "D"],
+    "matieres": ["Français", "Anglais", "Philo"]
+  },
+  {
+    "id": "uac_injeps_recreologie",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "Institut National de la Jeunesse de l'Education Physique et Sportive (INJEPS)",
+    "nom": "Récréologie",
+    "series": ["A1", "A2", "B", "C", "D"],
+    "matieres": ["Français", "Anglais", "Philo"]
+  },
+  {
+    "id": "uac_injeps_entrepreneuriat",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "Institut National de la Jeunesse de l'Education Physique et Sportive (INJEPS)",
+    "nom": "Entrepreneuriat social",
+    "series": ["A1", "A2", "B", "C", "D"],
+    "matieres": ["Français", "Anglais", "Philo"]
+  },
+  {
+    "id": "uac_ens_hist_geo",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "Ecole Normale Supérieure de Porto-Novo",
+    "nom": "Histoire et Géographie",
+    "series": ["A1", "A2", "B", "C", "D"],
+    "matieres": ["Culture générale", "Hist-Géo", "Français"]
+  },
+  {
+    "id": "uac_ens_espagnol",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "Ecole Normale Supérieure de Porto-Novo",
+    "nom": "Espagnol",
+    "series": ["A1", "A2", "B", "C", "D"],
+    "matieres": ["Culture générale", "Espagnol", "Français"]
+  },
+  {
+    "id": "uac_ens_allemand",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "Ecole Normale Supérieure de Porto-Novo",
+    "nom": "Allemand",
+    "series": ["A1", "A2", "B", "C", "D"],
+    "matieres": ["Culture générale", "Allemand", "Français"]
+  },
+  {
+    "id": "uac_ens_anglais",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "Ecole Normale Supérieure de Porto-Novo",
+    "nom": "Anglais",
+    "series": ["A1", "A2", "B", "C", "D"],
+    "matieres": ["Culture générale", "Anglais", "Français"]
+  },
+  {
+    "id": "uac_ens_francais",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "Ecole Normale Supérieure de Porto-Novo",
+    "nom": "Français",
+    "series": ["A1", "A2", "B", "C", "D"],
+    "matieres": ["Culture générale", "Français", "Anglais"]
+  },
+  {
+    "id": "uac_ens_philo",
+    "university": "Université d'Abomey-Calavi",
+    "category": "ecole",
+    "etablissement": "Ecole Normale Supérieure de Porto-Novo",
+    "nom": "Philosophie",
+    "series": ["A1", "A2", "B", "C", "D"],
+    "matieres": ["Culture générale", "Philo", "Français"]
+  },
+  {
+    "id": "uac_flash_geomatique",
+    "university": "Université d'Abomey-Calavi",
+    "category": "faculte",
+    "etablissement": "Faculté des Lettres, Arts et Sciences Humaines d'Adjarra (FLASH-Adjarra)",
+    "nom": "Géographie et Aménagement du Territoire",
+    "series": ["A1", "A2", "B", "C", "D"],
+    "matieres": ["Français", "Hist-Géo", "Maths"]
+  },
+  {
+    "id": "uac_flash_socio",
+    "university": "Université d'Abomey-Calavi",
+    "category": "faculte",
+    "etablissement": "Faculté des Lettres, Arts et Sciences Humaines d'Adjarra (FLASH-Adjarra)",
+    "nom": "Socio-Anthropologie",
+    "series": ["A1", "A2", "B", "C", "D"],
+    "matieres": ["Français", "Hist-Géo", "Maths"]
+  },
+  {
+    "id": "uac_flash_anglais",
+    "university": "Université d'Abomey-Calavi",
+    "category": "faculte",
+    "etablissement": "Faculté des Lettres, Arts et Sciences Humaines d'Adjarra (FLASH-Adjarra)",
+    "nom": "Anglais",
+    "series": ["A1", "A2", "B", "C", "D"],
+    "matieres": ["Français", "Hist-Géo", "Anglais"]
+  },
+  {
+    "id": "uac_fllac_allemand",
+    "university": "Université d'Abomey-Calavi",
+    "category": "faculte",
+    "etablissement": "Faculté des Lettres, Langues, Arts et Communications (FLLAC)",
+    "nom": "Allemand",
+    "series": ["A1", "A2", "B"],
+    "matieres": ["Allemand", "Anglais", "Français"]
+  },
+  {
+    "id": "uac_fllac_anglais",
+    "university": "Université d'Abomey-Calavi",
+    "category": "faculte",
+    "etablissement": "Faculté des Lettres, Langues, Arts et Communications (FLLAC)",
+    "nom": "Anglais",
+    "series": ["A1", "A2", "B", "C", "D"],
+    "matieres": ["Anglais", "Français", "Hist-Géo"]
+  },
+  {
+    "id": "uac_fllac_espagnol",
+    "university": "Université d'Abomey-Calavi",
+    "category": "faculte",
+    "etablissement": "Faculté des Lettres, Langues, Arts et Communications (FLLAC)",
+    "nom": "Espagnol",
+    "series": ["A1", "A2", "B"],
+    "matieres": ["Espagnol", "Anglais", "Français"]
+  },
+  {
+    "id": "uac_fllac_lettres",
+    "university": "Université d'Abomey-Calavi",
+    "category": "faculte",
+    "etablissement": "Faculté des Lettres, Langues, Arts et Communications (FLLAC)",
+    "nom": "Lettres Modernes",
+    "series": ["A1", "A2", "B", "C", "D"],
+    "matieres": ["Français", "Anglais", "Philo"]
+  },
+  {
+    "id": "uac_fllac_communication",
+    "university": "Université d'Abomey-Calavi",
+    "category": "faculte",
+    "etablissement": "Faculté des Lettres, Langues, Arts et Communications (FLLAC)",
+    "nom": "Sciences du Langage et de la Communication",
+    "series": ["A1", "A2", "B", "C", "D"],
+    "matieres": ["Français", "Anglais", "Philo"]
+  },
+  {
+    "id": "uac_fsa_production_vegetale",
+    "university": "Université d'Abomey-Calavi",
+    "category": "faculte",
+    "etablissement": "Faculté des Sciences Agronomiques (FSA)",
+    "nom": "Sciences et Techniques de Production Végétale",
+    "series": ["C", "D"],
+    "matieres": ["Maths", "PCT", "SVT"]
+  },
+  {
+    "id": "uac_fsa_production_animale",
+    "university": "Université d'Abomey-Calavi",
+    "category": "faculte",
+    "etablissement": "Faculté des Sciences Agronomiques (FSA)",
+    "nom": "Sciences et Techniques de Production Animale",
+    "series": ["C", "D"],
+    "matieres": ["Maths", "PCT", "SVT"]
+  },
+  {
+    "id": "uac_fsa_forets",
+    "university": "Université d'Abomey-Calavi",
+    "category": "faculte",
+    "etablissement": "Faculté des Sciences Agronomiques (FSA)",
+    "nom": "Aménagement et Gestion des Forêts et Parcours Naturels",
+    "series": ["C", "D"],
+    "matieres": ["Maths", "PCT", "SVT"]
+  },
+  {
+    "id": "uac_fsa_genie_rural",
+    "university": "Université d'Abomey-Calavi",
+    "category": "faculte",
+    "etablissement": "Faculté des Sciences Agronomiques (FSA)",
+    "nom": "Génie Rural, Mécanisation Agricole, Pêche et Aquaculture",
+    "series": ["C", "D"],
+    "matieres": ["Maths", "PCT", "SVT"]
+  },
+  {
+    "id": "uac_fsa_nutrition",
+    "university": "Université d'Abomey-Calavi",
+    "category": "faculte",
+    "etablissement": "Faculté des Sciences Agronomiques (FSA)",
+    "nom": "Nutrition et Technologie Alimentaires",
+    "series": ["C", "D"],
+    "matieres": ["Maths", "PCT", "SVT"]
+  },
+  {
+    "id": "uac_fsa_agroeconomie",
+    "university": "Université d'Abomey-Calavi",
+    "category": "faculte",
+    "etablissement": "Faculté des Sciences Agronomiques (FSA)",
+    "nom": "Agroéconomie, Sociologie et Vulgarisation Rurales",
+    "series": ["C", "D"],
+    "matieres": ["Maths", "PCT", "SVT"]
+  },
+  {
+    "id": "uac_fsa_entrepreneuriat",
+    "university": "Université d'Abomey-Calavi",
+    "category": "faculte",
+    "etablissement": "Faculté des Sciences Agronomiques (FSA)",
+    "nom": "Entreprenariat Agricole",
+    "series": ["C", "D"],
+    "matieres": ["Maths", "PCT", "SVT"]
+  },
+  {
+    "id": "uac_fss_medecine",
+    "university": "Université d'Abomey-Calavi",
+    "category": "faculte",
+    "etablissement": "Faculté des Sciences de la Santé (FSS)",
+    "nom": "Médecine Générale",
+    "series": ["C", "D"],
+    "matieres": ["SVT", "Maths", "PCT"],
+    "customCoefficients": {
+      "C": { "SVT": 2, "Maths": 6, "PCT": 5 },
+      "D": { "SVT": 5, "Maths": 4, "PCT": 4 }
+    }
+  },
+  {
+    "id": "uac_fss_pharmacie",
+    "university": "Université d'Abomey-Calavi",
+    "category": "faculte",
+    "etablissement": "Faculté des Sciences de la Santé (FSS)",
+    "nom": "Pharmacie",
+    "series": ["C", "D"],
+    "matieres": ["Maths", "PCT", "SVT"]
+  },
+  {
+    "id": "uac_fss_kinesitherapie",
+    "university": "Université d'Abomey-Calavi",
+    "category": "faculte",
+    "etablissement": "Faculté des Sciences de la Santé (FSS)",
+    "nom": "Kinésithérapie",
+    "series": ["C", "D"],
+    "matieres": ["PCT", "SVT", "Maths"]
+  },
+  {
+    "id": "uac_fss_assistance",
+    "university": "Université d'Abomey-Calavi",
+    "category": "faculte",
+    "etablissement": "Faculté des Sciences de la Santé (FSS)",
+    "nom": "Assistance sociale",
+    "series": ["A1", "A2", "B", "D"],
+    "matieres": ["Philo", "Hist-Géo", "SVT"]
+  },
+  {
+    "id": "uac_fss_nutrition",
+    "university": "Université d'Abomey-Calavi",
+    "category": "faculte",
+    "etablissement": "Faculté des Sciences de la Santé (FSS)",
+    "nom": "Nutrition et Diététique",
+    "series": ["C", "D"],
+    "matieres": ["Maths", "PCT", "SVT"]
+  },
+  {
+    "id": "uac_fss_biomedicale",
+    "university": "Université d'Abomey-Calavi",
+    "category": "faculte",
+    "etablissement": "Faculté des Sciences de la Santé (FSS)",
+    "nom": "Analyse Biomédicale",
+    "series": ["C", "D"],
+    "matieres": ["Maths", "PCT", "SVT"]
+  },
+  {
+    "id": "uac_fadesp_droit",
+    "university": "Université d'Abomey-Calavi",
+    "category": "faculte",
+    "etablissement": "Faculté de Droit et de Science Politique (FADESP)",
+    "nom": "Droit",
+    "series": ["A1", "A2", "B", "C", "D"],
+    "matieres": ["Français", "Anglais", "Hist-Géo"]
+  },
+  {
+    "id": "uac_fadesp_sciences_po",
+    "university": "Université d'Abomey-Calavi",
+    "category": "faculte",
+    "etablissement": "Faculté de Droit et de Science Politique (FADESP)",
+    "nom": "Sciences Politiques",
+    "series": ["A1", "A2", "B", "C", "D"],
+    "matieres": ["Français", "Anglais", "Hist-Géo"]
+  },
+  {
+    "id": "uac_faseg_economie",
+    "university": "Université d'Abomey-Calavi",
+    "category": "faculte",
+    "etablissement": "Faculté des Sciences Economiques et de Gestion (FASEG)",
+    "nom": "Sciences Economiques et de Gestion",
+    "series": ["B", "C", "D"],
+    "matieres": ["Maths", "Economie", "Français"]
+  },
+  {
+    "id": "uac_faseg_econometrie",
+    "university": "Université d'Abomey-Calavi",
+    "category": "faculte",
+    "etablissement": "Faculté des Sciences Economiques et de Gestion (FASEG)",
+    "nom": "Econométrie et Statistiques Appliquées",
+    "series": ["C", "D"],
+    "matieres": ["Maths", "PCT", "Français"]
+  },
+  {
+    "id": "uac_faseg_comptables",
+    "university": "Université d'Abomey-Calavi",
+    "category": "faculte",
+    "etablissement": "Faculté des Sciences Economiques et de Gestion (FASEG)",
+    "nom": "Sciences et Techniques Comptables et Financières",
+    "series": ["B", "C", "D"],
+    "matieres": ["Maths", "Economie", "Français"]
+  },
+  {
+    "id": "uac_fast_svt",
+    "university": "Université d'Abomey-Calavi",
+    "category": "faculte",
+    "etablissement": "Faculté des Sciences et Techniques (FAST)",
+    "nom": "Sciences de la Vie et de la Terre",
+    "series": ["C", "D"],
+    "matieres": ["SVT", "PCT", "Français"]
+  },
+  {
+    "id": "uac_fast_pc",
+    "university": "Université d'Abomey-Calavi",
+    "category": "faculte",
+    "etablissement": "Faculté des Sciences et Techniques (FAST)",
+    "nom": "Physique-Chimie",
+    "series": ["C", "D"],
+    "matieres": ["Maths", "PCT", "Français"]
+  },
+  {
+    "id": "uac_fast_mia",
+    "university": "Université d'Abomey-Calavi",
+    "category": "faculte",
+    "etablissement": "Faculté des Sciences et Techniques (FAST)",
+    "nom": "Mathématiques Informatique et Applications",
+    "series": ["C"],
+    "matieres": ["Maths", "PCT", "Français"]
+  },
+  {
+    "id": "uac_fast_energies",
+    "university": "Université d'Abomey-Calavi",
+    "category": "faculte",
+    "etablissement": "Faculté des Sciences et Techniques (FAST)",
+    "nom": "Energies Renouvelables et Systèmes Energétiques",
+    "series": ["C", "D"],
+    "matieres": ["Maths", "PCT", "Français"]
+  },
+  {
+    "id": "uac_fast_genetique",
+    "university": "Université d'Abomey-Calavi",
+    "category": "faculte",
+    "etablissement": "Faculté des Sciences et Techniques (FAST)",
+    "nom": "Génétique, Biotechnologies et Ressources Biologiques",
+    "series": ["C", "D"],
+    "matieres": ["SVT", "PCT", "Français"]
+  },
+  {
+    "id": "uac_fast_microbiologie",
+    "university": "Université d'Abomey-Calavi",
+    "category": "faculte",
+    "etablissement": "Faculté des Sciences et Techniques (FAST)",
+    "nom": "Microbiologie et Biotechnologie Alimentaire",
+    "series": ["C", "D"],
+    "matieres": ["SVT", "PCT", "Français"]
+  },
+  {
+    "id": "uac_fast_hydrobiologie",
+    "university": "Université d'Abomey-Calavi",
+    "category": "faculte",
+    "etablissement": "Faculté des Sciences et Techniques (FAST)",
+    "nom": "Hydrobiologie Appliquée",
+    "series": ["C", "D"],
+    "matieres": ["SVT", "PCT", "Français"]
+  },
+  {
+    "id": "uac_fashs_geographie",
+    "university": "Université d'Abomey-Calavi",
+    "category": "faculte",
+    "etablissement": "Faculté des Sciences Humaines et Sociales (FASHS)",
+    "nom": "Géographie et Aménagement du Territoire",
+    "series": ["A1", "A2", "B", "C", "D"],
+    "matieres": ["Anglais", "Maths", "Hist-Géo"]
+  },
+  {
+    "id": "uac_fashs_psychologie",
+    "university": "Université d'Abomey-Calavi",
+    "category": "faculte",
+    "etablissement": "Faculté des Sciences Humaines et Sociales (FASHS)",
+    "nom": "Psychologie",
+    "series": ["A1", "A2", "B", "D"],
+    "matieres": ["Maths", "Français", "SVT"]
+  },
+  {
+    "id": "uac_fashs_education",
+    "university": "Université d'Abomey-Calavi",
+    "category": "faculte",
+    "etablissement": "Faculté des Sciences Humaines et Sociales (FASHS)",
+    "nom": "Sciences de l'Education et de la Formation",
+    "series": ["A1", "A2", "C", "D"],
+    "matieres": ["Français", "Anglais", "Philo"]
+  },
+  {
+    "id": "uac_fashs_philosophie",
+    "university": "Université d'Abomey-Calavi",
+    "category": "faculte",
+    "etablissement": "Faculté des Sciences Humaines et Sociales (FASHS)",
+    "nom": "Philosophie",
+    "series": ["A1", "A2", "B", "C", "D"],
+    "matieres": ["Français", "Anglais", "Philo"]
+  },
+  {
+    "id": "uac_fashs_socio",
+    "university": "Université d'Abomey-Calavi",
+    "category": "faculte",
+    "etablissement": "Faculté des Sciences Humaines et Sociales (FASHS)",
+    "nom": "Socio-Anthropologie",
+    "series": ["A1", "A2", "B", "C", "D"],
+    "matieres": ["Français", "Philo", "Hist-Géo"]
+  },
+  {
+    "id": "uac_fashs_histoire",
+    "university": "Université d'Abomey-Calavi",
+    "category": "faculte",
+    "etablissement": "Faculté des Sciences Humaines et Sociales (FASHS)",
+    "nom": "Histoire et Archéologie",
+    "series": ["A1", "A2", "B", "C", "D"],
+    "matieres": ["Français", "Hist-Géo", "Anglais"]
+  },
+  {
+    "id": "uac_fashs_psychotravail",
+    "university": "Université d'Abomey-Calavi",
+    "category": "faculte",
+    "etablissement": "Faculté des Sciences Humaines et Sociales (FASHS)",
+    "nom": "Psychologie du travail et des Organisations",
+    "series": ["A1", "A2", "B", "C", "D"],
+    "matieres": ["Maths", "SVT", "Anglais"]
+  },
+  {
+    "id": "up_fa_production_vegetale",
+    "university": "Université de Parakou",
+    "category": "ecole",
+    "etablissement": "Faculté d'Agronomie (FA)",
+    "nom": "Sciences et Techniques de Production Végétale",
+    "series": ["C", "D", "DEAT"],
+    "matieres": ["Maths", "PCT", "SVT"]
+  },
+  {
+    "id": "up_fa_production_animale",
+    "university": "Université de Parakou",
+    "category": "ecole",
+    "etablissement": "Faculté d'Agronomie (FA)",
+    "nom": "Sciences et Techniques de Production Animale et Halieutique",
+    "series": ["C", "D", "DEAT"],
+    "matieres": ["Maths", "PCT", "SVT"]
+  },
+  {
+    "id": "up_fa_ressources_naturelles",
+    "university": "Université de Parakou",
+    "category": "ecole",
+    "etablissement": "Faculté d'Agronomie (FA)",
+    "nom": "Aménagement et Gestion des Ressources Naturelles",
+    "series": ["C", "D", "DEAT"],
+    "matieres": ["Maths", "PCT", "SVT"]
+  },
+  {
+    "id": "up_fa_sociologie_rurale",
+    "university": "Université de Parakou",
+    "category": "ecole",
+    "etablissement": "Faculté d'Agronomie (FA)",
+    "nom": "Sociologie et Economie Rurales",
+    "series": ["C", "D", "DEAT"],
+    "matieres": ["Maths", "PCT", "SVT"]
+  },
+  {
+    "id": "up_fa_nutrition",
+    "university": "Université de Parakou",
+    "category": "ecole",
+    "etablissement": "Faculté d'Agronomie (FA)",
+    "nom": "Nutrition et Sciences Agroalimentaires",
+    "series": ["C", "D", "DEAT"],
+    "matieres": ["Maths", "PCT", "SVT"]
+  },
+  {
+    "id": "up_enatse_sante_publique",
+    "university": "Université de Parakou",
+    "category": "ecole",
+    "etablissement": "Ecole Nationale de formation des Techniciens Supérieurs en Santé Publique et Surveillance Epidémiologique (ENATSE)",
+    "nom": "Santé publique et surveillance épidémiologique",
+    "series": ["C", "D"],
+    "matieres": ["Maths", "Anglais", "SVT"]
+  },
+  {
+    "id": "up_ifsio_infirmiers",
+    "university": "Université de Parakou",
+    "category": "ecole",
+    "etablissement": "Institut de Formation en Soins Infirmiers et Obstétricaux (IFSIO)",
+    "nom": "Soins Infirmiers",
+    "series": ["C", "D"],
+    "matieres": ["PCT", "SVT", "Maths"]
+  },
+  {
+    "id": "up_ifsio_obstetricaux",
+    "university": "Université de Parakou",
+    "category": "ecole",
+    "etablissement": "Institut de Formation en Soins Infirmiers et Obstétricaux (IFSIO)",
+    "nom": "Soins obstétricaux",
+    "series": ["C", "D"],
+    "matieres": ["PCT", "SVT", "Maths"]
+  },
+  {
+    "id": "up_iut_banques",
+    "university": "Université de Parakou",
+    "category": "ecole",
+    "etablissement": "Institut Universitaire de Technologie (IUT)",
+    "nom": "Gestion des Banques",
+    "series": ["C", "D", "G2"],
+    "matieres": ["Maths", "Français", "Anglais"]
+  },
+  {
+    "id": "up_iut_commerciale",
+    "university": "Université de Parakou",
+    "category": "ecole",
+    "etablissement": "Institut Universitaire de Technologie (IUT)",
+    "nom": "Gestion Commerciale",
+    "series": ["B", "C", "D", "G3", "DT"],
+    "matieres": ["Maths", "Français", "Anglais"]
+  },
+  {
+    "id": "up_iut_entreprises",
+    "university": "Université de Parakou",
+    "category": "ecole",
+    "etablissement": "Institut Universitaire de Technologie (IUT)",
+    "nom": "Gestion des Entreprises",
+    "series": ["C", "D", "G2"],
+    "matieres": ["Maths", "Français", "Anglais"]
+  },
+  {
+    "id": "up_iut_transports",
+    "university": "Université de Parakou",
+    "category": "ecole",
+    "etablissement": "Institut Universitaire de Technologie (IUT)",
+    "nom": "Gestion des Transports et Logistiques",
+    "series": ["B", "C", "D", "G2"],
+    "matieres": ["Maths", "Français", "Anglais"]
+  },
+  {
+    "id": "up_iut_informatique",
+    "university": "Université de Parakou",
+    "category": "ecole",
+    "etablissement": "Institut Universitaire de Technologie (IUT)",
+    "nom": "Informatique de Gestion",
+    "series": ["C", "D", "G2"],
+    "matieres": ["Maths", "Français", "Anglais"]
+  },
+  {
+    "id": "up_iut_grh",
+    "university": "Université de Parakou",
+    "category": "ecole",
+    "etablissement": "Institut Universitaire de Technologie (IUT)",
+    "nom": "Gestion des Ressources Humaines",
+    "series": ["A2", "B", "C", "D", "G1", "G2", "G3"],
+    "matieres": ["Maths", "Français", "Anglais"]
+  },
+  {
+    "id": "up_enspd_statistiques",
+    "university": "Université de Parakou",
+    "category": "ecole",
+    "etablissement": "Ecole Nationale de Statistique, de Planification et de Démographie (ENSPD)",
+    "nom": "Statistiques Appliquées",
+    "series": ["C", "D"],
+    "matieres": ["Culture générale", "Maths", "Français"]
+  },
+  {
+    "id": "up_enspd_planification",
+    "university": "Université de Parakou",
+    "category": "ecole",
+    "etablissement": "Ecole Nationale de Statistique, de Planification et de Démographie (ENSPD)",
+    "nom": "Planification et Suivi Evaluation",
+    "series": ["C", "D"],
+    "matieres": ["Culture générale", "Maths", "Français"]
+  },
+  {
+    "id": "up_fm_medecine",
+    "university": "Université de Parakou",
+    "category": "faculte",
+    "etablissement": "Faculté de Médecine (FM)",
+    "nom": "Médecine Humaine",
+    "series": ["C", "D"],
+    "matieres": ["Maths", "PCT", "SVT"]
+  },
+  {
+    "id": "up_faseg_analyse",
+    "university": "Université de Parakou",
+    "category": "faculte",
+    "etablissement": "Faculté de Sciences Economiques et de Gestion (FASEG)",
+    "nom": "Analyse et Politique Economiques",
+    "series": ["B", "C", "D", "G2", "G3"],
+    "matieres": ["Maths", "Français", "Anglais"]
+  },
+  {
+    "id": "up_faseg_agricole",
+    "university": "Université de Parakou",
+    "category": "faculte",
+    "etablissement": "Faculté de Sciences Economiques et de Gestion (FASEG)",
+    "nom": "Economie Agricole",
+    "series": ["B", "C", "D", "G2", "G3"],
+    "matieres": ["Maths", "Français", "Anglais"]
+  },
+  {
+    "id": "up_faseg_collectivites",
+    "university": "Université de Parakou",
+    "category": "faculte",
+    "etablissement": "Faculté de Sciences Economiques et de Gestion (FASEG)",
+    "nom": "Economie et Finance des Collectivités Locales",
+    "series": ["B", "C", "D", "G2", "G3"],
+    "matieres": ["Maths", "Français", "Anglais"]
+  },
+  {
+    "id": "up_faseg_internationales",
+    "university": "Université de Parakou",
+    "category": "faculte",
+    "etablissement": "Faculté de Sciences Economiques et de Gestion (FASEG)",
+    "nom": "Economie et Finance Internationales",
+    "series": ["B", "C", "D", "G2", "G3"],
+    "matieres": ["Maths", "Français", "Anglais"]
+  },
+  {
+    "id": "up_faseg_entrepreneuriat",
+    "university": "Université de Parakou",
+    "category": "faculte",
+    "etablissement": "Faculté de Sciences Economiques et de Gestion (FASEG)",
+    "nom": "Entrepreneuriat et Gestion des Entreprises",
+    "series": ["B", "C", "D", "G2", "G3"],
+    "matieres": ["Maths", "Français", "Anglais"]
+  },
+  {
+    "id": "up_faseg_marketing",
+    "university": "Université de Parakou",
+    "category": "faculte",
+    "etablissement": "Faculté de Sciences Economiques et de Gestion (FASEG)",
+    "nom": "Marketing et Management des Organisations",
+    "series": ["B", "C", "D", "G2", "G3", "DT"],
+    "matieres": ["Maths", "Français", "Anglais"]
+  },
+  {
+    "id": "up_faseg_finance",
+    "university": "Université de Parakou",
+    "category": "faculte",
+    "etablissement": "Faculté de Sciences Economiques et de Gestion (FASEG)",
+    "nom": "Finance et Comptabilité",
+    "series": ["B", "C", "D", "G2", "G3"],
+    "matieres": ["Maths", "Français", "Anglais"]
+  },
+  {
+    "id": "up_fdsp_prive",
+    "university": "Université de Parakou",
+    "category": "faculte",
+    "etablissement": "Faculté de Droit et Sciences Politiques (FDSP)",
+    "nom": "Droit Privé",
+    "series": ["A1", "A2", "B", "C", "D", "G1", "G2", "G3"],
+    "matieres": ["Français", "Philo", "Hist-Géo"]
+  },
+  {
+    "id": "up_fdsp_public",
+    "university": "Université de Parakou",
+    "category": "faculte",
+    "etablissement": "Faculté de Droit et Sciences Politiques (FDSP)",
+    "nom": "Droit Public",
+    "series": ["A1", "A2", "B", "C", "D", "G1", "G2", "G3"],
+    "matieres": ["Français", "Philo", "Hist-Géo"]
+  },
+  {
+    "id": "up_fdsp_sciences_po",
+    "university": "Université de Parakou",
+    "category": "faculte",
+    "etablissement": "Faculté de Droit et Sciences Politiques (FDSP)",
+    "nom": "Sciences Politiques et Relations Internationales",
+    "series": ["A1", "A2", "B", "C", "D", "G1", "G2", "G3"],
+    "matieres": ["Français", "Philo", "Hist-Géo"]
+  },
+  {
+    "id": "up_flash_allemand",
+    "university": "Université de Parakou",
+    "category": "faculte",
+    "etablissement": "Faculté des Lettres, Arts et Sciences Humaines (FLASH)",
+    "nom": "Allemand",
+    "series": ["A1", "A2", "B"],
+    "matieres": ["Français", "Philo", "Allemand"]
+  },
+  {
+    "id": "up_flash_anglais",
+    "university": "Université de Parakou",
+    "category": "faculte",
+    "etablissement": "Faculté des Lettres, Arts et Sciences Humaines (FLASH)",
+    "nom": "Anglais",
+    "series": ["A1", "A2", "B", "C", "D", "DEAT"],
+    "matieres": ["Français", "Anglais", "Maths"]
+  },
+  {
+    "id": "up_flash_espagnol",
+    "university": "Université de Parakou",
+    "category": "faculte",
+    "etablissement": "Faculté des Lettres, Arts et Sciences Humaines (FLASH)",
+    "nom": "Espagnol",
+    "series": ["A1", "A2", "B"],
+    "matieres": ["Français", "Philo", "Espagnol"]
+  },
+  {
+    "id": "up_flash_geographie",
+    "university": "Université de Parakou",
+    "category": "faculte",
+    "etablissement": "Faculté des Lettres, Arts et Sciences Humaines (FLASH)",
+    "nom": "Géographie et Aménagement du Territoire",
+    "series": ["A1", "A2", "B", "C", "D", "DEAT"],
+    "matieres": ["Français", "Anglais", "Maths"]
+  },
+  {
+    "id": "up_flash_socio",
+    "university": "Université de Parakou",
+    "category": "faculte",
+    "etablissement": "Faculté des Lettres, Arts et Sciences Humaines (FLASH)",
+    "nom": "Sociologie Anthropologie",
+    "series": ["A1", "A2", "B", "C", "D", "DEAT"],
+    "matieres": ["Français", "Anglais", "Maths"]
+  },
+  {
+    "id": "up_flash_lettres",
+    "university": "Université de Parakou",
+    "category": "faculte",
+    "etablissement": "Faculté des Lettres, Arts et Sciences Humaines (FLASH)",
+    "nom": "Lettres Modernes",
+    "series": ["A1", "A2"],
+    "matieres": ["Français", "Philo", "Hist-Géo"]
+  },
+  {
+    "id": "unstim_enset_comptabilite",
+    "university": "Université Nationale des Sciences, Technologies, Ingénierie et Mathématiques",
+    "category": "ecole",
+    "etablissement": "Ecole Normale Supérieure de l'Enseignement technique (ENSET)",
+    "nom": "Comptabilité",
+    "series": ["B", "G2", "G3", "C", "D", "DT"],
+    "matieres": ["Culture générale", "Etude de cas/Maths", "Economie/Techn Compta"]
+  },
+  {
+    "id": "unstim_enset_economie",
+    "university": "Université Nationale des Sciences, Technologies, Ingénierie et Mathématiques",
+    "category": "ecole",
+    "etablissement": "Ecole Normale Supérieure de l'Enseignement technique (ENSET)",
+    "nom": "Economie",
+    "series": ["B", "G2", "G3", "C", "D", "DT"],
+    "matieres": ["Culture générale", "Etude de cas/Maths", "Economie/Techn Compta"]
+  },
+  {
+    "id": "unstim_enset_electrotech",
+    "university": "Université Nationale des Sciences, Technologies, Ingénierie et Mathématiques",
+    "category": "ecole",
+    "etablissement": "Ecole Normale Supérieure de l'Enseignement technique (ENSET)",
+    "nom": "Electrotechnique",
+    "series": ["C", "D", "F2", "F3", "DT"],
+    "matieres": ["Culture générale", "PCT", "Electrotechnique"]
+  },
+  {
+    "id": "unstim_enset_civil",
+    "university": "Université Nationale des Sciences, Technologies, Ingénierie et Mathématiques",
+    "category": "ecole",
+    "etablissement": "Ecole Normale Supérieure de l'Enseignement technique (ENSET)",
+    "nom": "Génie Civil",
+    "series": ["C", "D", "F4", "DT/BTP"],
+    "matieres": ["Culture générale", "PCT", "RDM"]
+  },
+  {
+    "id": "unstim_enset_secretariat",
+    "university": "Université Nationale des Sciences, Technologies, Ingénierie et Mathématiques",
+    "category": "ecole",
+    "etablissement": "Ecole Normale Supérieure de l'Enseignement technique (ENSET)",
+    "nom": "Secrétariat",
+    "series": ["A1", "A2", "B", "G1"],
+    "matieres": ["Culture générale", "Secretariat_Bureautique", "Economie"]
+  },
+  {
+    "id": "unstim_enset_meca_auto",
+    "university": "Université Nationale des Sciences, Technologies, Ingénierie et Mathématiques",
+    "category": "ecole",
+    "etablissement": "Ecole Normale Supérieure de l'Enseignement technique (ENSET)",
+    "nom": "Mécanique Automobile",
+    "series": ["C", "D", "F2", "DT/MA"],
+    "matieres": ["Culture générale", "PCT", "Technologie Automobile"]
+  },
+  {
+    "id": "unstim_enset_fab_meca",
+    "university": "Université Nationale des Sciences, Technologies, Ingénierie et Mathématiques",
+    "category": "ecole",
+    "etablissement": "Ecole Normale Supérieure de l'Enseignement technique (ENSET)",
+    "nom": "Fabrication Mécanique",
+    "series": ["C", "D", "E", "F1", "DT/FM"],
+    "matieres": ["Culture générale", "PCT", "RDM"]
+  },
+  {
+    "id": "unstim_enset_economie_familiale",
+    "university": "Université Nationale des Sciences, Technologies, Ingénierie et Mathématiques",
+    "category": "ecole",
+    "etablissement": "Ecole Normale Supérieure de l'Enseignement technique (ENSET)",
+    "nom": "Economie Familiale et Sociale",
+    "series": ["A1", "A2", "B", "C", "D", "DT/EFS"],
+    "matieres": ["Culture générale", "PCT", "Educ santé"]
+  },
+  {
+    "id": "unstim_enset_hotellerie",
+    "university": "Université Nationale des Sciences, Technologies, Ingénierie et Mathématiques",
+    "category": "ecole",
+    "etablissement": "Ecole Normale Supérieure de l'Enseignement technique (ENSET)",
+    "nom": "Hôtellerie-Restauration",
+    "series": ["A1", "A2", "B", "C", "D", "DT"],
+    "matieres": ["Culture générale", "PCT", "Tech BR"]
+  },
+  {
+    "id": "unstim_enset_froid",
+    "university": "Université Nationale des Sciences, Technologies, Ingénierie et Mathématiques",
+    "category": "ecole",
+    "etablissement": "Ecole Normale Supérieure de l'Enseignement technique (ENSET)",
+    "nom": "Froid et Climatisation",
+    "series": ["C", "D", "E", "F3", "DT/FC"],
+    "matieres": ["Culture générale", "PCT", "Tech Froid"]
+  },
+  {
+    "id": "unstim_enset_electronique",
+    "university": "Université Nationale des Sciences, Technologies, Ingénierie et Mathématiques",
+    "category": "ecole",
+    "etablissement": "Ecole Normale Supérieure de l'Enseignement technique (ENSET)",
+    "nom": "Electronique",
+    "series": ["C", "D", "F2", "DT/EAp"],
+    "matieres": ["Culture générale", "PCT", "EST"]
+  },
+  {
+    "id": "unstim_enset_energies",
+    "university": "Université Nationale des Sciences, Technologies, Ingénierie et Mathématiques",
+    "category": "ecole",
+    "etablissement": "Ecole Normale Supérieure de l'Enseignement technique (ENSET)",
+    "nom": "Energies Renouvelables",
+    "series": ["C", "D", "F2", "F3", "DT/Electricité"],
+    "matieres": ["Culture générale", "PCT", "Maths Appliquées"]
+  },
+  {
+    "id": "unstim_enset_prod_animale",
+    "university": "Université Nationale des Sciences, Technologies, Ingénierie et Mathématiques",
+    "category": "ecole",
+    "etablissement": "Ecole Normale Supérieure de l'Enseignement technique (ENSET)",
+    "nom": "Production Animale",
+    "series": ["C", "D", "DEAT/PA"],
+    "matieres": ["Culture générale", "SVT/PCT", "Agriculture spéciale"]
+  },
+  {
+    "id": "unstim_enset_prod_vegetale",
+    "university": "Université Nationale des Sciences, Technologies, Ingénierie et Mathématiques",
+    "category": "ecole",
+    "etablissement": "Ecole Normale Supérieure de l'Enseignement technique (ENSET)",
+    "nom": "Production végétale",
+    "series": ["C", "D", "DEAT/PV"],
+    "matieres": ["Culture générale", "SVT/PCT", "Agriculture spéciale"]
+  },
+  {
+    "id": "unstim_insti_civil",
+    "university": "Université Nationale des Sciences, Technologies, Ingénierie et Mathématiques",
+    "category": "ecole",
+    "etablissement": "Institut National Supérieur de Technologie Industrielle (INSTI)",
+    "nom": "Génie Civil",
+    "series": ["C", "D", "E", "F4", "DT/BTP", "DT/OG", "DT/DPB"],
+    "matieres": ["Maths", "PCT", "Anglais"]
+  },
+  {
+    "id": "unstim_insti_energetique_er",
+    "university": "Université Nationale des Sciences, Technologies, Ingénierie et Mathématiques",
+    "category": "ecole",
+    "etablissement": "Institut National Supérieur de Technologie Industrielle (INSTI)",
+    "nom": "Génie Energétique (Energies Renouvelables)",
+    "series": ["C", "D", "E", "F2", "F3", "DT"],
+    "matieres": ["Maths", "PCT", "Anglais"]
+  },
+  {
+    "id": "unstim_insti_energetique_fc",
+    "university": "Université Nationale des Sciences, Technologies, Ingénierie et Mathématiques",
+    "category": "ecole",
+    "etablissement": "Institut National Supérieur de Technologie Industrielle (INSTI)",
+    "nom": "Génie Energétique (Froid et climatisation)",
+    "series": ["C", "D", "E", "F3", "DT"],
+    "matieres": ["Maths", "PCT", "Anglais"]
+  },
+  {
+    "id": "unstim_insti_telecoms",
+    "university": "Université Nationale des Sciences, Technologies, Ingénierie et Mathématiques",
+    "category": "ecole",
+    "etablissement": "Institut National Supérieur de Technologie Industrielle (INSTI)",
+    "nom": "Génie Electrique et Informatique (Informatique et Télécommunications)",
+    "series": ["C", "D", "E", "F3", "DT"],
+    "matieres": ["Maths", "Anglais", "PCT"]
+  },
+  {
+    "id": "unstim_insti_elec_electro",
+    "university": "Université Nationale des Sciences, Technologies, Ingénierie et Mathématiques",
+    "category": "ecole",
+    "etablissement": "Institut National Supérieur de Technologie Industrielle (INSTI)",
+    "nom": "Génie Electrique et Informatique (Electronique et Electrotechnique)",
+    "series": ["C", "D", "E", "F3", "DT"],
+    "matieres": ["Maths", "PCT", "Anglais"]
+  },
+  {
+    "id": "unstim_insti_maintenance",
+    "university": "Université Nationale des Sciences, Technologies, Ingénierie et Mathématiques",
+    "category": "ecole",
+    "etablissement": "Institut National Supérieur de Technologie Industrielle (INSTI)",
+    "nom": "Maintenance des Systèmes (Maintenance Industrielle)",
+    "series": ["F1", "F2", "F3", "DT"],
+    "matieres": ["Maths", "PCT", "Construction_Mecanique"]
+  },
+  {
+    "id": "unstim_insti_meca_productique",
+    "university": "Université Nationale des Sciences, Technologies, Ingénierie et Mathématiques",
+    "category": "ecole",
+    "etablissement": "Institut National Supérieur de Technologie Industrielle (INSTI)",
+    "nom": "Génie Mécanique et productique",
+    "series": ["C", "D", "E", "F1", "DT"],
+    "matieres": ["Maths", "PCT", "Anglais"]
+  },
+  {
+    "id": "unstim_inspei_sti",
+    "university": "Université Nationale des Sciences, Technologies, Ingénierie et Mathématiques",
+    "category": "ecole",
+    "etablissement": "Institut National Supérieur des Classes Préparatoires aux Etudes d'Ingénieurs (INSPEI)",
+    "nom": "Sciences et Techniques de l'Ingénieur",
+    "series": ["C", "D", "E"],
+    "matieres": ["PCT", "Maths", "Culture générale"]
+  },
+  {
+    "id": "unstim_ens_nati_maths",
+    "university": "Université Nationale des Sciences, Technologies, Ingénierie et Mathématiques",
+    "category": "ecole",
+    "etablissement": "Ecole Normale Supérieure de Natitingou (ENS/Nati)",
+    "nom": "Mathématiques et Informatique",
+    "series": ["C", "D"],
+    "matieres": ["Culture générale", "Maths", "Français"]
+  },
+  {
+    "id": "unstim_ens_nati_pct",
+    "university": "Université Nationale des Sciences, Technologies, Ingénierie et Mathématiques",
+    "category": "ecole",
+    "etablissement": "Ecole Normale Supérieure de Natitingou (ENS/Nati)",
+    "nom": "Physique, Chimie et Technologie",
+    "series": ["C", "D"],
+    "matieres": ["Culture générale", "PCT", "Français"]
+  },
+  {
+    "id": "unstim_ens_nati_svt",
+    "university": "Université Nationale des Sciences, Technologies, Ingénierie et Mathématiques",
+    "category": "ecole",
+    "etablissement": "Ecole Normale Supérieure de Natitingou (ENS/Nati)",
+    "nom": "Sciences de la Vie et de la Terre",
+    "series": ["C", "D"],
+    "matieres": ["Culture générale", "SVT", "Français"]
+  },
+  {
+    "id": "unstim_ensbba_biotech_med",
+    "university": "Université Nationale des Sciences, Technologies, Ingénierie et Mathématiques",
+    "category": "ecole",
+    "etablissement": "Ecole Nationale Supérieure des Biosciences et Biotechnologies Appliquées (ENSBBA)",
+    "nom": "Biotechnologie Médicale",
+    "series": ["C", "D"],
+    "matieres": ["SVT", "PCT", "Maths"]
+  },
+  {
+    "id": "unstim_ensbba_biotech_pharm",
+    "university": "Université Nationale des Sciences, Technologies, Ingénierie et Mathématiques",
+    "category": "ecole",
+    "etablissement": "Ecole Nationale Superior des Biosciences et Biotechnologies Appliquees (ENSBBA)",
+    "nom": "Biotechnologie Pharmaceutique",
+    "series": ["C", "D"],
+    "matieres": ["SVT", "PCT", "Maths"]
+  },
+  {
+    "id": "unstim_ensbba_genetique",
+    "university": "Université Nationale des Sciences, Technologies, Ingénierie et Mathématiques",
+    "category": "ecole",
+    "etablissement": "Ecole Nationale Supérieure des Biosciences et Biotechnologies Appliquées (ENSBBA)",
+    "nom": "Génétique Biotechnologies et Applications",
+    "series": ["C", "D"],
+    "matieres": ["SVT", "PCT", "Maths"]
+  },
+  {
+    "id": "unstim_ensbba_bioprocedes",
+    "university": "Université Nationale des Sciences, Technologies, Ingénierie et Mathématiques",
+    "category": "ecole",
+    "etablissement": "Ecole Nationale Supérieure des Biosciences et Biotechnologies Appliquées (ENSBBA)",
+    "nom": "Génie Biologique et Bioprocédés",
+    "series": ["C", "D"],
+    "matieres": ["SVT", "PCT", "Maths"]
+  },
+  {
+    "id": "unstim_ensbba_nutrition",
+    "university": "Université Nationale des Sciences, Technologies, Ingénierie et Mathématiques",
+    "category": "ecole",
+    "etablissement": "Ecole Nationale Supérieure des Biosciences et Biotechnologies Appliquées (ENSBBA)",
+    "nom": "Diététique des aliments et Nutrition",
+    "series": ["C", "D"],
+    "matieres": ["SVT", "PCT", "Maths"]
+  },
+  {
+    "id": "unstim_ensgep_froid",
+    "university": "Université Nationale des Sciences, Technologies, Ingénierie et Mathématiques",
+    "category": "ecole",
+    "etablissement": "Ecole Nationale Supérieure de Génie Energétique et Procédés (ENSGEP)",
+    "nom": "Froid et Climatisation",
+    "series": ["C", "D", "DT/Froid"],
+    "matieres": ["Maths", "Anglais", "PCT"]
+  },
+  {
+    "id": "unstim_ensgep_motorises",
+    "university": "Université Nationale des Sciences, Technologies, Ingénierie et Mathématiques",
+    "category": "ecole",
+    "etablissement": "Ecole Nationale Supérieure de Génie Energétique et Procédés (ENSGEP)",
+    "nom": "Equipements motorisés",
+    "series": ["C", "D", "E", "DT"],
+    "matieres": ["Maths", "Anglais", "PCT"]
+  },
+  {
+    "id": "unstim_enstp_civil",
+    "university": "Université Nationale des Sciences, Technologies, Ingénierie et Mathématiques",
+    "category": "ecole",
+    "etablissement": "Ecole Nationale Supérieure des Travaux Publics (ENSTP)",
+    "nom": "Génie Civil",
+    "series": ["C", "D", "E", "EA", "F4", "DT/BTP"],
+    "matieres": ["Maths", "Anglais", "PCT"]
+  },
+  {
+    "id": "unstim_enstp_geomatique",
+    "university": "Université Nationale des Sciences, Technologies, Ingénierie et Mathématiques",
+    "category": "ecole",
+    "etablissement": "Ecole Nationale Supérieure des Travaux Publics (ENSTP)",
+    "nom": "Génie Géomatique Appliquée",
+    "series": ["C", "D", "F4", "DT/OG", "DT/BTP"],
+    "matieres": ["Maths", "Anglais", "PCT"]
+  },
+  {
+    "id": "unstim_enstp_architecture",
+    "university": "Université Nationale des Sciences, Technologies, Ingénierie et Mathématiques",
+    "category": "ecole",
+    "etablissement": "Ecole Nationale Supérieure des Travaux Publics (ENSTP)",
+    "nom": "Architecture et Urbanisme",
+    "series": ["C", "D", "F4", "DT/OG", "DT/BTP"],
+    "matieres": ["Maths", "Anglais", "PCT"]
+  },
+  {
+    "id": "unstim_enstp_hydraulique",
+    "university": "Université Nationale des Sciences, Technologies, Ingénierie et Mathématiques",
+    "category": "ecole",
+    "etablissement": "Ecole Nationale Supérieure des Travaux Publics (ENSTP)",
+    "nom": "Hydraulique et Assainissement",
+    "series": ["C", "D", "E", "EA", "F4"],
+    "matieres": ["Maths", "Anglais", "PCT"]
+  },
+  {
+    "id": "unstim_fast_maths",
+    "university": "Université Nationale des Sciences, Technologies, Ingénierie et Mathématiques",
+    "category": "faculte",
+    "etablissement": "Faculté des Sciences et Techniques de Natitingou (FAST/Natitingou)",
+    "nom": "Mathématiques Informatiques",
+    "series": ["C", "D"],
+    "matieres": ["Anglais", "PCT", "Maths"]
+  },
+  {
+    "id": "unstim_fast_pc",
+    "university": "Université Nationale des Sciences, Technologies, Ingénierie et Mathématiques",
+    "category": "faculte",
+    "etablissement": "Faculté des Sciences et Techniques de Natitingou (FAST/Natitingou)",
+    "nom": "Physique Chimie",
+    "series": ["C", "D"],
+    "matieres": ["Anglais", "PCT", "Maths"]
+  },
+  {
+    "id": "una_eaq_aquaculture",
+    "university": "Université Nationale d'Agriculture",
+    "category": "ecole",
+    "etablissement": "Ecole d'Aquaculture (EAq)",
+    "nom": "Aquaculture",
+    "series": ["C", "D", "DEAT"],
+    "matieres": ["SVT", "Maths", "PCT"]
+  },
+  {
+    "id": "una_ehaev_horticulture",
+    "university": "Université Nationale d'Agriculture",
+    "category": "ecole",
+    "etablissement": "Ecole d'Horticulture et d'Aménagement des Espaces Verts (EHAEV)",
+    "nom": "Horticulture et Aménagement des espaces Verts",
+    "series": ["C", "D", "DEAT"],
+    "matieres": ["SVT", "Maths", "PCT"]
+  },
+  {
+    "id": "una_egpvs_semenciere",
+    "university": "Université Nationale d'Agriculture",
+    "category": "ecole",
+    "etablissement": "Ecole de Gestion et de Production Végétale et Semencière (EGPVS)",
+    "nom": "Gestion et Production Végétale et Semencière",
+    "series": ["C", "D", "DEAT/PV"],
+    "matieres": ["SVT", "Maths", "PCT"]
+  },
+  {
+    "id": "una_estctpa_nutrition",
+    "university": "Université Nationale d'Agriculture",
+    "category": "ecole",
+    "etablissement": "Ecole des Sciences et Techniques de Conservation et de Transformation des Produits Agricoles (ESTCTPA)",
+    "nom": "Industrie des Produits Agro-Alimentaires et Nutrition Humaine",
+    "series": ["C", "D", "DEAT"],
+    "matieres": ["SVT", "Maths", "PCT"]
+  },
+  {
+    "id": "una_estctpa_bioressources",
+    "university": "Université Nationale d'Agriculture",
+    "category": "ecole",
+    "etablissement": "Ecole des Sciences et Techniques de Conservation et de Transformation des Produits Agricoles (ESTCTPA)",
+    "nom": "Industrie des Bio-Ressources",
+    "series": ["C", "D", "DEAT"],
+    "matieres": ["SVT", "Maths", "PCT"]
+  },
+  {
+    "id": "una_estctpa_emballage",
+    "university": "Université Nationale d'Agriculture",
+    "category": "ecole",
+    "etablissement": "Ecole des Sciences et Techniques de Conservation et de Transformation des Produits Agricoles (ESTCTPA)",
+    "nom": "Génie de Conditionnement Emballage et Stockage des Produits Alimentaires",
+    "series": ["C", "D", "DEAT"],
+    "matieres": ["SVT", "Maths", "PCT"]
+  },
+  {
+    "id": "una_egr_agroequipement",
+    "university": "Université Nationale d'Agriculture",
+    "category": "ecole",
+    "etablissement": "Ecole de Génie Rural (EGR)",
+    "nom": "Agroéquipement",
+    "series": ["C", "D", "E", "F1", "F2", "F3", "DT", "DEAT"],
+    "matieres": ["Maths", "PCT", "Anglais"]
+  },
+  {
+    "id": "una_egr_electrification",
+    "university": "Université Nationale d'Agriculture",
+    "category": "ecole",
+    "etablissement": "Ecole de Génie Rural (EGR)",
+    "nom": "Electrification Rurale et Energies Renouvelables",
+    "series": ["C", "D", "E", "F1", "F2", "F3", "DT"],
+    "matieres": ["Maths", "PCT", "Français"]
+  },
+  {
+    "id": "una_egr_infrastructures",
+    "university": "Université Nationale d'Agriculture",
+    "category": "ecole",
+    "etablissement": "Ecole de Génie Rural (EGR)",
+    "nom": "Infrastructures Rurales et Assainissement",
+    "series": ["C", "D", "E", "EA", "F1", "F4", "DT", "DEAT"],
+    "matieres": ["Maths", "PCT", "Français"]
+  },
+  {
+    "id": "una_egese_elevage",
+    "university": "Université Nationale d'Agriculture",
+    "category": "ecole",
+    "etablissement": "Ecole de Gestion et d'Exploitation des Systèmes d'Elevage (EGESE)",
+    "nom": "Productions et santé animales",
+    "series": ["C", "D", "DEAT/PA"],
+    "matieres": ["Maths", "PCT", "SVT"]
+  },
+  {
+    "id": "una_eapa_finance",
+    "university": "Université Nationale d'Agriculture",
+    "category": "ecole",
+    "etablissement": "Ecole d'Agrobusiness et de Politiques Agricoles (EAPA)",
+    "nom": "Finance Agricole",
+    "series": ["C", "D", "DEAT"],
+    "matieres": ["Maths", "PCT", "SVT"]
+  },
+  {
+    "id": "una_eapa_gestion",
+    "university": "Université Nationale d'Agriculture",
+    "category": "ecole",
+    "etablissement": "Ecole d'Agrobusiness et de Politiques Agricoles (EAPA)",
+    "nom": "Gestion des Exploitations Agricoles et Entreprises Agroalimentaires",
+    "series": ["C", "D", "DEAT"],
+    "matieres": ["Maths", "PCT", "SVT"]
+  },
+  {
+    "id": "una_eapa_marketing",
+    "university": "Université Nationale d'Agriculture",
+    "category": "ecole",
+    "etablissement": "Ecole d'Agrobusiness et de Politiques Agricoles (EAPA)",
+    "nom": "Marketing des Intrants et Produits Agricoles",
+    "series": ["C", "D", "DEAT"],
+    "matieres": ["Maths", "PCT", "SVT"]
+  },
+  {
+    "id": "una_esrva_sociologie",
+    "university": "Université Nationale d'Agriculture",
+    "category": "ecole",
+    "etablissement": "Ecole de Sociologie rurale et de Vulgarisation Agricole (ESRVA)",
+    "nom": "Sociologie rurale et Vulgarisation Agricole",
+    "series": ["C", "D", "DEAT"],
+    "matieres": ["Maths", "PCT", "SVT"]
+  },
+  {
+    "id": "una_efort_foresterie",
+    "university": "Université Nationale d'Agriculture",
+    "category": "ecole",
+    "etablissement": "Ecole de Foresterie Tropicale (EForT)",
+    "nom": "Foresterie Tropicale",
+    "series": ["C", "D", "DEAT/Foresterie"],
+    "matieres": ["Maths", "PCT", "SVT"]
+  }
+]
