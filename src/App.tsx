@@ -281,7 +281,7 @@ function App() {
 
                   <div className="flex flex-col sm:flex-row items-center gap-4 justify-between pt-3">
                     <p className="text-slate-500 text-xs leading-relaxed max-w-md text-center sm:text-left">
-                      Saisissez vos notes pour la série <strong className="text-slate-300">{selectedSeries}</strong> puis lancez le calcul.
+                      Saisissez vos notes pour la série <strong className="text-slate-300">{selectedSeries}</strong> puis lancez le calcul. L'EPS est saisie à titre indicatif et n'est pas comptée dans la moyenne.
                     </p>
                     <button
                       type="submit"

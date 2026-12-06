@@ -195,6 +195,8 @@ export function calculerMoyenneGeneraleBac(
   let totalCoeffs = 0;
 
   for (const matiere of matieres) {
+    // L'EPS est saisie mais n'entre pas dans la moyenne de classement officielle
+    if (matiere === 'EPS') continue;
     const note = notes[matiere] !== undefined ? notes[matiere] : 0;
     const coeff = resoudreCoefficient(matiere, serie);
     totalPoints += note * coeff;
@@ -359,7 +361,8 @@ export function obtenirMatieresRequisesPourSerie(serie: string): string[] {
         "Philosophie",
         "Histoire-Géographie",
         "Mathématiques",
-        "Sciences de la Vie et de la Terre (SVT)"
+        "Sciences de la Vie et de la Terre (SVT)",
+        "EPS"
       ];
     case 'A2':
       return [
@@ -369,7 +372,8 @@ export function obtenirMatieresRequisesPourSerie(serie: string): string[] {
         "Philosophie",
         "Histoire-Géographie",
         "Mathématiques",
-        "SVT"
+        "SVT",
+        "EPS"
       ];
     case 'B':
       return [
@@ -379,7 +383,8 @@ export function obtenirMatieresRequisesPourSerie(serie: string): string[] {
         "Sciences Économiques et Sociales (SES)",
         "Histoire-Géographie",
         "Philosophie",
-        "SVT"
+        "SVT",
+        "EPS"
       ];
     case 'C':
       return [
@@ -389,7 +394,8 @@ export function obtenirMatieresRequisesPourSerie(serie: string): string[] {
         "Français",
         "Anglais",
         "Histoire-Géographie",
-        "Philosophie"
+        "Philosophie",
+        "EPS"
       ];
     case 'D':
       return [
@@ -399,7 +405,8 @@ export function obtenirMatieresRequisesPourSerie(serie: string): string[] {
         "Français",
         "Anglais",
         "Histoire-Géographie",
-        "Philosophie"
+        "Philosophie",
+        "EPS"
       ];
     default:
       const matieresUniques = new Set<string>();
