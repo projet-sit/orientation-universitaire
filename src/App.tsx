@@ -249,7 +249,7 @@ function App() {
 
       <section className="relative z-10 max-w-5xl mx-auto px-5 py-10 space-y-10 flex-1 w-full">
           {/* Chiffres clés */}
-          <div className="animate-fadeInUp grid grid-cols-2 lg:grid-cols-4 gap-3">
+          <div className="animate-fadeInUp grid grid-cols-2 md:grid-cols-4 gap-3">
             {[
               { valeur: String(NB_FILIERES), label: 'Filières référencées' },
               { valeur: '4', label: 'Universités publiques' },
