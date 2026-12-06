@@ -29,6 +29,68 @@ const UNIV_SHORT: Record<string, string> = {
   "Université Nationale d'Agriculture": "UNA"
 };
 
+const NB_FILIERES = (filieresData as Filiere[]).length;
+
+const UNIVERSITE_DETAILS: Record<string, { resume: string; exemples: string }> = {
+  "Université d'Abomey-Calavi": {
+    resume: "La plus grande université publique du Bénin, toutes disciplines confondues.",
+    exemples: "FSS, FADESP, FAST, FASEG, FLLAC, EPAC, ENEAM…"
+  },
+  "Université de Parakou": {
+    resume: "Le pôle universitaire public du nord du pays.",
+    exemples: "Médecine, agronomie, droit, IUT, statistique…"
+  },
+  "Université Nationale des Sciences, Technologies, Ingénierie et Mathématiques": {
+    resume: "Les formations scientifiques, technologiques et d'ingénierie.",
+    exemples: "ENSET, INSTI, ENSTP, INSPEI, ENSBBA…"
+  },
+  "Université Nationale d'Agriculture": {
+    resume: "Les écoles spécialisées en sciences agronomiques.",
+    exemples: "Aquaculture, horticulture, génie rural, agrobusiness…"
+  }
+};
+
+const ETAPES_GUIDE = [
+  {
+    numero: "01",
+    titre: "Choisissez votre série",
+    texte: "Sélectionnez votre série du Baccalauréat général : A1, A2, B, C ou D. Les matières et les coefficients officiels s'adaptent automatiquement."
+  },
+  {
+    numero: "02",
+    titre: "Saisissez vos notes",
+    texte: "Entrez vos notes sur 20 pour chaque matière obligatoire, EPS comprise. La barre de progression se remplit au fur et à mesure."
+  },
+  {
+    numero: "03",
+    titre: "Comparez les filières",
+    texte: "L'outil calcule votre moyenne pondérée pour chaque filière éligible et la compare au seuil d'admissibilité estimé."
+  }
+];
+
+const FAQ_ITEMS = [
+  {
+    question: "Comment est calculée la moyenne générale du Bac ?",
+    reponse: "Chaque note est multipliée par son coefficient officiel selon la série. On additionne tous les points obtenus, puis on divise par le total des coefficients. L'EPS est prise en compte avec un coefficient de 1."
+  },
+  {
+    question: "Les résultats garantissent-ils une place à l'université ?",
+    reponse: "Non. L'outil fournit une estimation basée sur les coefficients et les seuils connus. L'admission réelle dépend du nombre de candidats, des places disponibles et du classement final de chaque filière."
+  },
+  {
+    question: "Pourquoi l'EPS n'intervient-elle pas dans le score des filières ?",
+    reponse: "L'EPS entre dans la moyenne générale, mais chaque filière est évaluée sur ses 3 matières principales avec leurs coefficients spécifiques. L'EPS ne fait donc pas partie des matières de sélection."
+  },
+  {
+    question: "À quoi sert le filtre de moyenne ?",
+    reponse: "Il masque les filières dont la moyenne d'admissibilité estimée est inférieure au seuil choisi. L'option « Toutes » affiche l'ensemble des filières compatibles avec votre série."
+  },
+  {
+    question: "Mes notes sont-elles envoyées sur un serveur ?",
+    reponse: "Non. Tous les calculs sont effectués directement dans votre navigateur. Vos notes ne sont ni transmises ni enregistrées : elles disparaissent dès que vous rechargez la page."
+  }
+];
+
 function App() {
   const [selectedSeries, setSelectedSeries] = useState<string>('');
   const [notes, setNotes] = useState<Record<string, string>>({});
@@ -167,21 +229,44 @@ function App() {
       <div className="fixed top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 h-[800px] w-[800px] rounded-full bg-purple-500/[0.03] blur-[200px] pointer-events-none" />
 
       {/* Header */}
-      <header className="relative z-10 max-w-5xl mx-auto px-5 pt-10 pb-8">
+      <header className="relative z-10 max-w-5xl mx-auto px-5 pt-12 pb-6">
         <div className="flex flex-col gap-6">
-          <div className="space-y-3">
-            <h1 className="text-3xl md:text-4xl lg:text-5xl font-black tracking-tight text-white leading-[1.1]">
+          <div className="space-y-4">
+            <span className="inline-flex items-center gap-2 rounded-full border border-cyan-500/60 bg-cyan-950/30 px-3.5 py-1.5 text-[0.72rem] font-bold uppercase tracking-[0.16em] text-cyan-400">
+              <span className="h-1.5 w-1.5 rounded-full bg-cyan-400" />
+              Bénin · Orientation post-Bac
+            </span>
+            <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-[1.05]">
               Orientation
               <span className="bg-gradient-to-r from-cyan-400 via-blue-400 to-indigo-400 bg-clip-text text-transparent"> Universitaire</span>
             </h1>
-            <p className="text-slate-400 text-sm md:text-base max-w-2xl leading-relaxed">
-              Calculez votre moyenne d'éligibilité aux filières des universités publiques du Bénin — UAC, Parakou, UNSTIM et UNA.
+            <p className="text-slate-400 text-base md:text-lg max-w-2xl leading-relaxed">
+              Estimez votre moyenne d'éligibilité aux filières des universités publiques du Bénin — UAC, Université de Parakou, UNSTIM et UNA — à partir des notes de votre Baccalauréat.
             </p>
           </div>
         </div>
       </header>
 
       <section className="relative z-10 max-w-5xl mx-auto px-5 py-10 space-y-10 flex-1 w-full">
+          {/* Chiffres clés */}
+          <div className="animate-fadeInUp grid grid-cols-2 lg:grid-cols-4 gap-3">
+            {[
+              { valeur: String(NB_FILIERES), label: 'Filières référencées' },
+              { valeur: '4', label: 'Universités publiques' },
+              { valeur: '5', label: 'Séries du Bac couvertes' },
+              { valeur: '0 FCFA', label: 'Accès libre et gratuit' }
+            ].map((stat) => (
+              <div key={stat.label} className="glass-card rounded-2xl px-4 py-4 text-center">
+                <p className="text-2xl md:text-3xl font-extrabold text-cyan-400 tabular-nums leading-none">
+                  {stat.valeur}
+                </p>
+                <p className="text-slate-500 text-[0.72rem] font-semibold mt-2 leading-snug">
+                  {stat.label}
+                </p>
+              </div>
+            ))}
+          </div>
+
           <>
             {/* STEP 1 */}
             <div className="animate-fadeInUp space-y-5">
@@ -217,7 +302,7 @@ function App() {
                         <span className={`text-2xl font-black tracking-tight block ${isSelected ? 'text-cyan-400' : 'text-white'}`}>
                           {series.id}
                         </span>
-                        <p className="text-slate-400 text-[11px] leading-snug">
+                        <p className="text-slate-400 text-[0.82rem] leading-snug">
                           {series.desc}
                         </p>
                       </div>
@@ -239,7 +324,7 @@ function App() {
                 <div>
                   <span className="text-cyan-400 text-xs font-bold uppercase tracking-widest">Étape 2</span>
                   <h2 className="text-xl md:text-2xl font-bold text-white mt-1">Vos notes du Baccalauréat</h2>
-                  <p className="text-slate-500 text-xs mt-1">
+                  <p className="text-slate-500 text-sm mt-1">
                     {filledCount}/{requiredSubjects.length} matières renseignées
                   </p>
                 </div>
@@ -256,7 +341,7 @@ function App() {
                   <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
                     {requiredSubjects.map((subject) => (
                       <div key={subject} className="group">
-                        <label className="text-xs font-semibold text-slate-400 block mb-1.5 px-0.5 group-focus-within:text-cyan-400 transition-colors">
+                        <label className="text-sm font-semibold text-slate-400 block mb-1.5 px-0.5 group-focus-within:text-cyan-400 transition-colors">
                           {subject}
                         </label>
                         <div className="relative">
@@ -271,7 +356,7 @@ function App() {
                             placeholder="12"
                             className="w-full bg-slate-950/60 border border-slate-800 focus:border-cyan-500/50 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-700 focus:outline-none focus:ring-1 focus:ring-cyan-500/20 transition-all duration-200 font-medium"
                           />
-                          <span className="absolute right-3 top-1/2 -translate-y-1/2 text-[11px] text-slate-600 font-semibold group-focus-within:text-cyan-500/60 transition-colors">
+                          <span className="absolute right-3 top-1/2 -translate-y-1/2 text-[0.82rem] text-slate-600 font-semibold group-focus-within:text-cyan-500/60 transition-colors">
                             / 20
                           </span>
                         </div>
@@ -280,7 +365,7 @@ function App() {
                   </div>
 
                   <div className="flex flex-col sm:flex-row items-center gap-4 justify-between pt-3">
-                    <p className="text-slate-500 text-xs leading-relaxed max-w-md text-center sm:text-left">
+                    <p className="text-slate-500 text-sm leading-relaxed max-w-md text-center sm:text-left">
                       Saisissez vos notes pour la série <strong className="text-slate-300">{selectedSeries}</strong> puis lancez le calcul. L'EPS est comptée dans la moyenne générale (coefficient 1) mais n'entre pas dans le calcul des filières.
                     </p>
                     <button
@@ -306,11 +391,11 @@ function App() {
                 className="animate-fadeInUp-delay-2 space-y-8 scroll-mt-6"
               >
                 {/* Header */}
-                <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-2 border-b border-slate-800/40">
+                <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-5 pb-2 border-b border-slate-800/40">
                   <div>
                     <span className="text-cyan-400 text-xs font-bold uppercase tracking-widest">Étape 3</span>
                     <h2 className="text-xl md:text-2xl font-extrabold text-white mt-1">Résultats d'orientation</h2>
-                    <p className="text-slate-500 text-xs mt-1">
+                    <p className="text-slate-500 text-sm mt-1">
                       {totalResults} filière{totalResults > 1 ? 's' : ''} éligible{totalResults > 1 ? 's' : ''} {minAverageThreshold > 0 ? `(Moyenne ${minAverageThreshold.toFixed(2)})` : '(Toutes les filières)'}
                     </p>
                   </div>
@@ -318,7 +403,7 @@ function App() {
                   <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full md:w-auto">
                     {/* Seuil de moyenne minimale (10 à 19) */}
                     <div className="flex items-center gap-1 bg-slate-950/40 border border-slate-800/80 rounded-xl p-1 shrink-0 overflow-x-auto max-w-full no-scrollbar">
-                      <span className="text-[10px] font-bold text-slate-500 uppercase tracking-wider px-2 shrink-0">
+                      <span className="text-[0.75rem] font-bold text-slate-500 uppercase tracking-wider px-2 shrink-0">
                         Filtre :
                       </span>
                       {[
@@ -348,7 +433,7 @@ function App() {
                         placeholder="Rechercher une filière ou école..."
                         value={searchQuery}
                         onChange={(e) => setSearchQuery(e.target.value)}
-                        className="w-full bg-slate-950/40 border border-slate-800/80 focus:border-cyan-500/50 rounded-xl px-4 py-2.5 text-xs text-slate-200 placeholder-slate-600 focus:outline-none focus:ring-1 focus:ring-cyan-500/20 transition-all duration-200"
+                        className="w-full bg-slate-950/40 border border-slate-800/80 focus:border-cyan-500/50 rounded-xl px-4 py-2.5 text-sm text-slate-200 placeholder-slate-600 focus:outline-none focus:ring-1 focus:ring-cyan-500/20 transition-all duration-200"
                       />
                       {searchQuery && (
                         <button 
@@ -366,42 +451,42 @@ function App() {
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 animate-fadeInUp">
                   {/* Card 1: Moyenne Générale Élève (Ex: 12,45) */}
                   <div className="glass-card rounded-2xl p-5 flex flex-col justify-between border-l-4 border-l-cyan-400 bg-gradient-to-br from-cyan-950/30 to-slate-950/60 shadow-md">
-                    <span className="text-cyan-400 text-[10px] font-bold uppercase tracking-wider">Moyenne Générale du Bac</span>
+                    <span className="text-cyan-400 text-[0.75rem] font-bold uppercase tracking-wider">Moyenne Générale du Bac</span>
                     <span className="text-3xl md:text-4xl font-black text-white mt-1 tabular-nums">
                       {generalBacAverage.toFixed(2).replace('.', ',')}
                       <span className="text-xs text-slate-400 font-semibold ml-1">/ 20</span>
                     </span>
-                    <span className="text-[9px] text-slate-400 mt-1 font-medium">
+                    <span className="text-[0.68rem] text-slate-400 mt-1 font-medium">
                       Pondération officielle ({generalBacStats.totalPoints.toFixed(1)} pts / {generalBacStats.totalCoeffs} coeff)
                     </span>
                   </div>
 
                   {/* Card 2: Meilleure Moyenne Filière */}
                   <div className="glass-card rounded-2xl p-5 flex flex-col justify-between border-l-4 border-l-amber-400 bg-gradient-to-br from-amber-950/20 to-slate-950/60 shadow-md">
-                    <span className="text-amber-400 text-[10px] font-bold uppercase tracking-wider">Meilleure Moyenne Filière</span>
+                    <span className="text-amber-400 text-[0.75rem] font-bold uppercase tracking-wider">Meilleure Moyenne Filière</span>
                     <span className="text-3xl md:text-4xl font-black text-amber-300 mt-1 tabular-nums">
                       {maxAverage.toFixed(2).replace('.', ',')}
                       <span className="text-xs text-slate-400 font-semibold ml-1">/ 20</span>
                     </span>
-                    <span className="text-[9px] text-slate-400 mt-1 font-medium">Score max avec coefficients</span>
+                    <span className="text-[0.68rem] text-slate-400 mt-1 font-medium">Score max avec coefficients</span>
                   </div>
 
                   {/* Card 3: Écoles */}
                   <div className="glass-card rounded-2xl p-5 flex flex-col justify-between border-l-4 border-l-indigo-500/60 shadow-md">
-                    <span className="text-slate-400 text-[10px] font-bold uppercase tracking-wider">Écoles Éligibles</span>
+                    <span className="text-slate-400 text-[0.75rem] font-bold uppercase tracking-wider">Écoles Éligibles</span>
                     <span className="text-3xl font-black text-indigo-400 mt-1">
                       {groupedResults.reduce((sum, g) => sum + g.ecoles.length, 0)}
                     </span>
-                    <span className="text-[9px] text-slate-500 mt-1">Filières sélectives</span>
+                    <span className="text-[0.68rem] text-slate-500 mt-1">Filières sélectives</span>
                   </div>
 
                   {/* Card 4: Facultés */}
                   <div className="glass-card rounded-2xl p-5 flex flex-col justify-between border-l-4 border-l-emerald-500/60 shadow-md">
-                    <span className="text-slate-400 text-[10px] font-bold uppercase tracking-wider">Facultés Éligibles</span>
+                    <span className="text-slate-400 text-[0.75rem] font-bold uppercase tracking-wider">Facultés Éligibles</span>
                     <span className="text-3xl font-black text-emerald-400 mt-1">
                       {groupedResults.reduce((sum, g) => sum + g.facultes.length, 0)}
                     </span>
-                    <span className="text-[9px] text-slate-500 mt-1">Filières classiques</span>
+                    <span className="text-[0.68rem] text-slate-500 mt-1">Filières classiques</span>
                   </div>
                 </div>
 
@@ -413,7 +498,7 @@ function App() {
                         !
                       </div>
                       <h3 className="text-base font-bold text-white">Aucune filière admissible</h3>
-                      <p className="text-slate-400 text-xs leading-relaxed max-w-sm mx-auto">
+                      <p className="text-slate-400 text-sm leading-relaxed max-w-sm mx-auto">
                         Aucune filière n'a été trouvée avec une moyenne d'admissibilité supérieure ou égale à <strong className="text-slate-200">{minAverageThreshold.toFixed(2)}</strong> pour vos notes saisies.
                       </p>
                       <button
@@ -436,7 +521,7 @@ function App() {
                               {group.university}
                             </h3>
                           </div>
-                          <span className="text-[11px] font-bold text-slate-400 shrink-0 bg-slate-950/40 border border-slate-800/60 px-3 py-1 rounded-full">
+                          <span className="text-[0.82rem] font-bold text-slate-400 shrink-0 bg-slate-950/40 border border-slate-800/60 px-3 py-1 rounded-full">
                             {group.ecoles.length + group.facultes.length} filière{group.ecoles.length + group.facultes.length !== 1 ? 's' : ''} admissible{group.ecoles.length + group.facultes.length !== 1 ? 's' : ''}
                           </span>
                         </div>
@@ -444,7 +529,7 @@ function App() {
                         <div className="grid grid-cols-1 gap-8 pl-0 sm:pl-3">
                           {!group.hasResults && (
                             <div className="rounded-2xl border border-slate-800/70 bg-slate-950/30 px-5 py-4">
-                              <p className="text-xs text-slate-500 leading-relaxed">
+                              <p className="text-sm text-slate-500 leading-relaxed">
                                 Aucune filière admissible pour cette université avec les notes saisies.
                               </p>
                             </div>
@@ -453,7 +538,7 @@ function App() {
                           {/* Ecoles */}
                           {group.ecoles.length > 0 && (
                             <div className="space-y-3">
-                              <h4 className="text-[11px] font-black uppercase tracking-widest text-indigo-400 px-0.5 flex items-center gap-1.5">
+                              <h4 className="text-[0.82rem] font-black uppercase tracking-widest text-indigo-400 px-0.5 flex items-center gap-1.5">
                                 <span className="h-1.5 w-1.5 rounded-full bg-indigo-400" />
                                 Écoles ({group.ecoles.length})
                               </h4>
@@ -465,19 +550,19 @@ function App() {
                                   >
                                     <div className="space-y-2">
                                       <div className="flex items-start justify-between gap-2">
-                                        <span className="text-[9px] font-extrabold text-indigo-400 bg-indigo-950/40 border border-indigo-900/30 px-2 py-0.5 rounded uppercase tracking-wider block">
+                                        <span className="text-[0.68rem] font-bold text-indigo-400 bg-indigo-950/40 border border-indigo-900/30 px-2 py-0.5 rounded-md tracking-wide block leading-snug">
                                           {filiere.etablissement}
                                         </span>
                                       </div>
-                                      <h5 className="text-xs md:text-sm font-bold text-white leading-snug group-hover:text-indigo-400 transition-colors">
+                                      <h5 className="text-sm md:text-base font-bold text-white leading-snug group-hover:text-indigo-400 transition-colors">
                                         {filiere.nom}
                                       </h5>
                                     </div>
                                     
                                     <div>
                                       <div className="flex items-center justify-between pt-2 border-t border-slate-900">
-                                        <span className="text-[10px] text-slate-500">Moyenne</span>
-                                        <span className={`text-sm md:text-base font-black tabular-nums ${
+                                        <span className="text-[0.75rem] text-slate-500">Moyenne</span>
+                                        <span className={`text-base md:text-lg font-black tabular-nums ${
                                           filiere.average >= 16 
                                             ? 'text-emerald-400' 
                                             : filiere.average >= 15
@@ -499,7 +584,7 @@ function App() {
                           {/* Facultés */}
                           {group.facultes.length > 0 && (
                             <div className="space-y-3">
-                              <h4 className="text-[11px] font-black uppercase tracking-widest text-cyan-400 px-0.5 flex items-center gap-1.5">
+                              <h4 className="text-[0.82rem] font-black uppercase tracking-widest text-cyan-400 px-0.5 flex items-center gap-1.5">
                                 <span className="h-1.5 w-1.5 rounded-full bg-cyan-400" />
                                 Facultés ({group.facultes.length})
                               </h4>
@@ -511,19 +596,19 @@ function App() {
                                   >
                                     <div className="space-y-2">
                                       <div className="flex items-start justify-between gap-2">
-                                        <span className="text-[9px] font-extrabold text-cyan-400 bg-cyan-950/40 border border-cyan-900/30 px-2 py-0.5 rounded uppercase tracking-wider block">
+                                        <span className="text-[0.68rem] font-bold text-cyan-400 bg-cyan-950/40 border border-cyan-900/30 px-2 py-0.5 rounded-md tracking-wide block leading-snug">
                                           {filiere.etablissement}
                                         </span>
                                       </div>
-                                      <h5 className="text-xs md:text-sm font-bold text-white leading-snug group-hover:text-cyan-400 transition-colors">
+                                      <h5 className="text-sm md:text-base font-bold text-white leading-snug group-hover:text-cyan-400 transition-colors">
                                         {filiere.nom}
                                       </h5>
                                     </div>
                                     
                                     <div>
                                       <div className="flex items-center justify-between pt-2 border-t border-slate-900">
-                                        <span className="text-[10px] text-slate-500">Moyenne</span>
-                                        <span className={`text-sm md:text-base font-black tabular-nums ${
+                                        <span className="text-[0.75rem] text-slate-500">Moyenne</span>
+                                        <span className={`text-base md:text-lg font-black tabular-nums ${
                                           filiere.average >= 16 
                                             ? 'text-emerald-400' 
                                             : filiere.average >= 15
@@ -550,22 +635,100 @@ function App() {
             )}
           </>
 
+          {/* Guide : comment ça marche */}
+          <div className="animate-fadeInUp space-y-6 pt-4">
+            <div className="max-w-2xl">
+              <span className="text-cyan-400 text-[0.72rem] font-bold uppercase tracking-[0.16em]">Guide</span>
+              <h2 className="text-2xl md:text-3xl font-bold text-white mt-2">Comment ça marche ?</h2>
+              <p className="text-slate-500 text-sm md:text-base mt-2 leading-relaxed">
+                Trois étapes suffisent pour estimer vos chances d'admission dans les filières publiques du Bénin.
+              </p>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+              {ETAPES_GUIDE.map((etape) => (
+                <div key={etape.numero} className="glass-card rounded-2xl p-5 md:p-6 space-y-3">
+                  <span className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-cyan-950/60 border border-cyan-800/30 text-cyan-400 text-sm font-black tabular-nums">
+                    {etape.numero}
+                  </span>
+                  <h3 className="text-base md:text-lg font-bold text-white">{etape.titre}</h3>
+                  <p className="text-slate-500 text-sm leading-relaxed">{etape.texte}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {/* Universités couvertes */}
+          <div className="animate-fadeInUp space-y-6">
+            <div className="max-w-2xl">
+              <span className="text-cyan-400 text-[0.72rem] font-bold uppercase tracking-[0.16em]">Couverture</span>
+              <h2 className="text-2xl md:text-3xl font-bold text-white mt-2">Les universités couvertes</h2>
+              <p className="text-slate-500 text-sm md:text-base mt-2 leading-relaxed">
+                {NB_FILIERES} filières réparties dans les 4 universités publiques du Bénin, avec leurs coefficients et leurs matières de sélection.
+              </p>
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              {UNIVERSITIES_ORDER.map((univName) => {
+                const info = UNIVERSITE_DETAILS[univName];
+                const count = (filieresData as Filiere[]).filter(f => f.university === univName).length;
+                return (
+                  <div key={univName} className="result-card glass-card rounded-2xl p-5 flex flex-col gap-3">
+                    <div className="flex items-start justify-between gap-3">
+                      <span className="text-xs font-black text-cyan-400 bg-cyan-950/60 border border-cyan-800/30 px-2.5 py-1 rounded-lg shrink-0">
+                        {UNIV_SHORT[univName]}
+                      </span>
+                      <span className="text-[0.72rem] font-semibold text-slate-500 shrink-0">
+                        {count} filière{count > 1 ? 's' : ''}
+                      </span>
+                    </div>
+                    <h3 className="text-sm md:text-base font-bold text-white leading-snug">{univName}</h3>
+                    <p className="text-slate-500 text-sm leading-relaxed">{info?.resume}</p>
+                    <p className="text-slate-600 text-[0.72rem] leading-relaxed mt-auto pt-2 border-t border-slate-800/60">
+                      {info?.exemples}
+                    </p>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+
+          {/* FAQ */}
+          <div className="animate-fadeInUp space-y-6">
+            <div className="max-w-2xl">
+              <span className="text-cyan-400 text-[0.72rem] font-bold uppercase tracking-[0.16em]">Questions fréquentes</span>
+              <h2 className="text-2xl md:text-3xl font-bold text-white mt-2">Tout ce qu'il faut savoir</h2>
+            </div>
+            <div className="space-y-3">
+              {FAQ_ITEMS.map((item) => (
+                <details key={item.question} className="glass-card rounded-2xl px-5 py-4">
+                  <summary className="flex items-center justify-between gap-4 text-sm md:text-base font-bold text-white">
+                    <span>{item.question}</span>
+                    <span className="faq-icon text-cyan-400 text-xl leading-none shrink-0" aria-hidden="true">+</span>
+                  </summary>
+                  <p className="text-slate-500 text-sm leading-relaxed pt-3 mt-3 border-t border-slate-800/60">
+                    {item.reponse}
+                  </p>
+                </details>
+              ))}
+            </div>
+          </div>
+
       </section>
 
       <footer className="relative z-10 border-t border-slate-800/30 mt-20 py-10 px-5 text-center">
-        <div className="max-w-3xl mx-auto space-y-3">
+        <div className="max-w-3xl mx-auto space-y-4">
           {isCalculated && selectedSeries && (
-            <div className="rounded-2xl border border-slate-700 bg-black px-4 py-3 text-left shadow-sm">
-              <p className="text-[12px] font-semibold leading-relaxed text-white">
-                Ce simulateur donne une estimation indicative basée sur la formule officielle de classement. Il ne garantit pas l’obtention d’une bourse ou d’une place, et le classement final dépend du nombre total de candidats et de leurs moyennes respectives pour chaque filière.
+            <div className="rounded-2xl border border-amber-500/30 bg-amber-500/10 px-5 py-4 text-left">
+              <p className="text-[0.85rem] font-semibold leading-relaxed text-slate-300">
+                <strong className="text-amber-400">Estimation indicative.</strong>{' '}
+                Ce simulateur s'appuie sur la formule officielle de classement, mais ne garantit pas l'obtention d'une bourse ou d'une place. Le classement final dépend du nombre de candidats et de leurs moyennes respectives pour chaque filière.
               </p>
             </div>
           )}
-          <p className="text-slate-600 text-[11px] leading-relaxed">
+          <p className="text-slate-600 text-[0.82rem] leading-relaxed">
             Calculateur basé sur la formule officielle du Ministère de l'Enseignement Supérieur du Bénin pour les séries du Baccalauréat Général (A1, A2, B, C, D).
           </p>
-          <p className="text-slate-700 text-[10px]">
-            © {new Date().getFullYear()} — Ministère de l'Enseignement Supérieur et de la Recherche Scientifique (MESRS) du Bénin.
+          <p className="text-slate-700 text-[0.75rem]">
+            © {new Date().getFullYear()} · Projet indépendant, non affilié au MESRS.
           </p>
         </div>
       </footer>
