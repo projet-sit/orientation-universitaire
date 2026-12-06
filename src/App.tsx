@@ -159,7 +159,7 @@ function App() {
   const allFilled = filledCount === requiredSubjects.length && requiredSubjects.length > 0;
 
   return (
-    <main className="light-theme bg-animated-gradient min-h-screen text-slate-700 antialiased relative">
+    <main className="light-theme bg-animated-gradient min-h-screen text-slate-700 antialiased relative flex flex-col">
       
       {/* Ambient light blobs */}
       <div className="fixed top-[-200px] left-[-100px] h-[600px] w-[600px] rounded-full bg-cyan-500/[0.07] blur-[150px] pointer-events-none" />
@@ -181,7 +181,7 @@ function App() {
         </div>
       </header>
 
-      <section className="relative z-10 max-w-5xl mx-auto px-5 py-10 space-y-10">
+      <section className="relative z-10 max-w-5xl mx-auto px-5 py-10 space-y-10 flex-1 w-full">
           <>
             {/* STEP 1 */}
             <div className="animate-fadeInUp space-y-5">
